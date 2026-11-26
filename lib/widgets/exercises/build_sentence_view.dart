@@ -4,6 +4,9 @@ import '../../models/exercise.dart';
 import '../../theme.dart';
 import 'speaker_button.dart';
 
+/// Room for two rows of chips in the answer area (chip ≈ 44 px + 8 px gap).
+const double _answerAreaHeight = 120;
+
 /// Word-bank exercise: tap tokens to build the translation.
 class BuildSentenceView extends StatelessWidget {
   const BuildSentenceView({
@@ -37,9 +40,12 @@ class BuildSentenceView extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 24),
+        // Fixed height so the word bank below never moves while the learner
+        // is tapping: a growing answer row used to shift the chips under the
+        // finger, so quick taps landed on the wrong words.
         Container(
           width: double.infinity,
-          constraints: const BoxConstraints(minHeight: 64),
+          height: _answerAreaHeight,
           padding: const EdgeInsets.all(8),
           decoration: BoxDecoration(
             border: Border(
@@ -47,16 +53,18 @@ class BuildSentenceView extends StatelessWidget {
               top: BorderSide(color: Colors.grey.shade300, width: 2),
             ),
           ),
-          child: Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              for (final i in chosen)
-                _Chip(
-                  text: exercise.bank[i],
-                  onTap: locked ? null : () => onChosenChanged([...chosen]..remove(i)),
-                ),
-            ],
+          child: SingleChildScrollView(
+            child: Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final i in chosen)
+                  _Chip(
+                    text: exercise.bank[i],
+                    onTap: locked ? null : () => onChosenChanged([...chosen]..remove(i)),
+                  ),
+              ],
+            ),
           ),
         ),
         const SizedBox(height: 24),
