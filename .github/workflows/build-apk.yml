@@ -14,7 +14,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HAS_RELEASE_KEY: ${{ secrets.KEYSTORE_BASE64 != '' }}
+      HAS_RELEASE_KEY: ${{ secrets.SIGNING_KEY != '' && secrets.KEYSTORE_PASSWORD != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,14 +36,20 @@ jobs:
       - run: flutter test
 
       # Sign with the project's own key when the secrets exist, so a new build
-      # installs over the previous one. Without them the debug key is used.
+      # installs over the previous one. SIGNING_KEY is the private key (one
+      # base64 line); the matching public certificate is committed as
+      # android/signing-cert.pem. Without the secrets the debug key is used.
       - name: Prepare release signing
         if: env.HAS_RELEASE_KEY == 'true'
         env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: |
-          echo "$KEYSTORE_BASE64" | base64 -d > android/app/upload-keystore.jks
+          echo "$SIGNING_KEY" | tr -d ' \n\r' | base64 -d > key.der
+          openssl pkey -inform DER -in key.der -out key.pem
+          openssl pkcs12 -export -in android/signing-cert.pem -inkey key.pem \
+            -name opieesti -out android/app/upload-keystore.jks -passout env:KEYSTORE_PASSWORD
+          rm -f key.der key.pem
           cat > android/key.properties <<EOF
           storeFile=upload-keystore.jks
           storePassword=$KEYSTORE_PASSWORD

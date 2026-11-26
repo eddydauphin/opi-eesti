@@ -62,8 +62,9 @@ release.
 ## Signing
 
 CI signs the APK with the project's release key when the repository secrets
-`KEYSTORE_BASE64` (the keystore, base64) and `KEYSTORE_PASSWORD` exist. The
-alias is `opieesti`. Keep the keystore safe: Android only installs an update
+`SIGNING_KEY` (the private key, one base64 line) and `KEYSTORE_PASSWORD`
+exist. The public certificate is committed as `android/signing-cert.pem`;
+CI rebuilds the keystore from the two at build time. The alias is `opieesti`. Keep the keystore safe: Android only installs an update
 over an existing app when both are signed with the same key. Without the
 secrets the build falls back to the debug key, which differs per CI runner,
 and updates then fail with "App not installed".
