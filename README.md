@@ -18,7 +18,12 @@ is saved on the phone, and nothing needs a connection, so it works on a plane.
 - 15 units and 45 lessons covering the CEFR A1 syllabus: greetings, numbers,
   people, food, family, time, home, colours and clothes, in town, shopping,
   daily life, free time, weather, health, past and future. About 400 words
-  and 260 sentences. An A1 test at the end of the tree is planned.
+  and 260 sentences.
+- A1 exam: 40 questions from every unit, 20 minutes, pass mark 80 %. It
+  unlocks when all lessons are done; a practice exam is available any time.
+  Passing earns a certificate screen and is recorded in progress.
+- Update check: when online, the app compares its build with the latest
+  release and offers the download. Nothing else uses the network.
 - Learner language chosen on first launch (English, French, Spanish) and
   changeable in Settings. Translations, prompts and the interface follow it.
 

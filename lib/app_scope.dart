@@ -5,6 +5,7 @@ import 'models/course.dart';
 import 'services/progress_store.dart';
 import 'services/settings_store.dart';
 import 'services/tts_service.dart';
+import 'services/update_checker.dart';
 
 /// Makes the course, progress, settings and TTS service available to every
 /// screen without a state-management package.
@@ -15,6 +16,7 @@ class AppScope extends InheritedWidget {
     required this.progress,
     required this.settings,
     required this.tts,
+    required this.updates,
     required super.child,
   });
 
@@ -22,6 +24,7 @@ class AppScope extends InheritedWidget {
   final ProgressStore progress;
   final SettingsStore settings;
   final TtsService tts;
+  final UpdateChecker updates;
 
   /// The learner's language code, e.g. "fr".
   String get lang => settings.language ?? 'en';
@@ -38,5 +41,6 @@ class AppScope extends InheritedWidget {
       course != old.course ||
       progress != old.progress ||
       settings != old.settings ||
-      tts != old.tts;
+      tts != old.tts ||
+      updates != old.updates;
 }

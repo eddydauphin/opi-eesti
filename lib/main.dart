@@ -10,6 +10,7 @@ import 'services/course_loader.dart';
 import 'services/progress_store.dart';
 import 'services/settings_store.dart';
 import 'services/tts_service.dart';
+import 'services/update_checker.dart';
 import 'theme.dart';
 
 void main() {
@@ -18,13 +19,14 @@ void main() {
 }
 
 class OpiEestiApp extends StatefulWidget {
-  const OpiEestiApp({super.key, this.course, this.progress, this.settings, this.tts});
+  const OpiEestiApp({super.key, this.course, this.progress, this.settings, this.tts, this.updates});
 
   /// Injectable for tests; the app loads its own when these are null.
   final Course? course;
   final ProgressStore? progress;
   final SettingsStore? settings;
   final TtsService? tts;
+  final UpdateChecker? updates;
 
   @override
   State<OpiEestiApp> createState() => _OpiEestiAppState();
@@ -38,9 +40,11 @@ class _OpiEestiAppState extends State<OpiEestiApp> {
     final progress = widget.progress ?? await ProgressStore.load();
     final settings = widget.settings ?? await SettingsStore.load();
     final tts = widget.tts ?? TtsService();
-    // Do not block startup on the TTS engine; it reports availability later.
+    final updates = widget.updates ?? UpdateChecker();
+    // Do not block startup on the TTS engine or the network; both report later.
     tts.init();
-    return _Boot(course, progress, settings, tts);
+    updates.check();
+    return _Boot(course, progress, settings, tts, updates);
   }
 
   @override
@@ -67,6 +71,7 @@ class _OpiEestiAppState extends State<OpiEestiApp> {
               progress: data.progress,
               settings: data.settings,
               tts: data.tts,
+              updates: data.updates,
               child: MaterialApp(
                 title: 'Õpi eesti',
                 theme: buildTheme(),
@@ -89,9 +94,10 @@ class _OpiEestiAppState extends State<OpiEestiApp> {
 }
 
 class _Boot {
-  _Boot(this.course, this.progress, this.settings, this.tts);
+  _Boot(this.course, this.progress, this.settings, this.tts, this.updates);
   final Course course;
   final ProgressStore progress;
   final SettingsStore settings;
   final TtsService tts;
+  final UpdateChecker updates;
 }

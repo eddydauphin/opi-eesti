@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:opi_eesti/models/course.dart';
 import 'package:opi_eesti/models/exercise.dart';
 import 'package:opi_eesti/models/progress.dart';
+import 'package:opi_eesti/services/exam_session.dart';
 import 'package:opi_eesti/services/exercise_generator.dart';
 import 'package:opi_eesti/services/lesson_session.dart';
 import 'package:opi_eesti/services/text_utils.dart';
@@ -170,6 +171,59 @@ void main() {
     });
   });
 
+  group('exam', () {
+    test('exam draws 40 questions from every unit in each language', () {
+      for (final lang in ['en', 'fr', 'es']) {
+        final gen = ExerciseGenerator(course, lang: lang, random: Random(21));
+        final qs = gen.forExam();
+        expect(qs.length, 40);
+        expect(qs.whereType<ChoiceExercise>().length, 30);
+        expect(qs.whereType<BuildSentenceExercise>().length, 10);
+        final unitsCovered = <String>{};
+        for (final q in qs) {
+          for (final k in q.wordKeys) {
+            final lesson = course.lessons.firstWhere((l) => l.words.any((w) => w.et == k),
+                orElse: () => course.lessons.first);
+            unitsCovered.add(course.unitOfLesson(lesson.id)!.id);
+          }
+        }
+        expect(unitsCovered.length, course.units.length, reason: lang);
+      }
+    });
+
+    test('scores, passes and lists mistakes', () {
+      final gen = ExerciseGenerator(course, random: Random(22));
+      final start = DateTime(2026, 1, 1, 10);
+      final s = ExamSession(gen.forExam(), timeLimit: const Duration(minutes: 20), passMark: 80, startedAt: start);
+      expect(s.remaining(start.add(const Duration(minutes: 5))), const Duration(minutes: 15));
+      expect(s.remaining(start.add(const Duration(minutes: 25))), Duration.zero);
+      var i = 0;
+      while (!s.finished) {
+        // Get 34 of 40 right (85%).
+        s.answer(correct: i < 34, given: 'x');
+        i++;
+      }
+      expect(s.answeredCount, 40);
+      expect(s.correctCount, 34);
+      expect(s.scorePercent, 85);
+      expect(s.passed, isTrue);
+      expect(s.mistakes.length, 6);
+      expect(s.mistakes.first.expected, isNotEmpty);
+    });
+
+    test('an early finish counts unanswered questions as wrong', () {
+      final gen = ExerciseGenerator(course, random: Random(23));
+      final s = ExamSession(gen.forExam(), timeLimit: const Duration(minutes: 20));
+      s.answer(correct: true, given: 'a');
+      s.answer(correct: true, given: 'b');
+      s.finish();
+      expect(s.correctCount, 2);
+      expect(s.scorePercent, 5);
+      expect(s.passed, isFalse);
+      expect(s.mistakes.length, 38);
+    });
+  });
+
   group('progress', () {
     test('streak grows on consecutive days and resets after a gap', () {
       final p = Progress();
@@ -197,12 +251,27 @@ void main() {
       expect(p.dueWords(t0), ['tere']);
     });
 
+    test('exam results keep the best score and first pass date', () {
+      final p = Progress();
+      p.recordExam('A1', scorePercent: 60, passed: false, now: DateTime(2026, 1, 1));
+      expect(p.levels['A1']!.passed, isFalse);
+      p.recordExam('A1', scorePercent: 90, passed: true, now: DateTime(2026, 1, 2));
+      p.recordExam('A1', scorePercent: 85, passed: true, now: DateTime(2026, 1, 3));
+      final r = p.levels['A1']!;
+      expect(r.attempts, 3);
+      expect(r.bestScore, 90);
+      expect(r.passedAt, DateTime(2026, 1, 2));
+    });
+
     test('round-trips through JSON', () {
       final p = Progress(xp: 42, streak: 3)
         ..completedLessons.add('u1l1')
         ..lastActiveDay = DateTime(2026, 1, 2)
-        ..recordAnswer('tere', correct: true, now: DateTime(2026, 1, 2, 10));
+        ..recordAnswer('tere', correct: true, now: DateTime(2026, 1, 2, 10))
+        ..recordExam('A1', scorePercent: 88, passed: true, now: DateTime(2026, 1, 3));
       final back = Progress.decode(p.encode());
+      expect(back.levels['A1']!.bestScore, 88);
+      expect(back.levels['A1']!.passedAt, DateTime(2026, 1, 3));
       expect(back.xp, 42);
       expect(back.streak, 3);
       expect(back.completedLessons, {'u1l1'});

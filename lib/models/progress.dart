@@ -37,19 +37,46 @@ class WordProgress {
       );
 }
 
+/// Outcome of the level exam (e.g. A1) for one level.
+class LevelResult {
+  LevelResult({this.bestScore = 0, this.attempts = 0, this.passedAt});
+
+  /// Best score in percent.
+  int bestScore;
+  int attempts;
+  DateTime? passedAt;
+
+  bool get passed => passedAt != null;
+
+  Map<String, dynamic> toJson() => {
+        'best': bestScore,
+        'attempts': attempts,
+        if (passedAt != null) 'passedAt': passedAt!.toIso8601String(),
+      };
+
+  factory LevelResult.fromJson(Map<String, dynamic> json) => LevelResult(
+        bestScore: (json['best'] as num?)?.toInt() ?? 0,
+        attempts: (json['attempts'] as num?)?.toInt() ?? 0,
+        passedAt: json['passedAt'] == null ? null : DateTime.parse(json['passedAt'] as String),
+      );
+}
+
 /// Everything the app remembers about the learner. Stored locally as JSON.
 class Progress {
   Progress({
     Set<String>? completedLessons,
     Map<String, WordProgress>? words,
+    Map<String, LevelResult>? levels,
     this.xp = 0,
     this.streak = 0,
     this.lastActiveDay,
   })  : completedLessons = completedLessons ?? {},
-        words = words ?? {};
+        words = words ?? {},
+        levels = levels ?? {};
 
   final Set<String> completedLessons;
   final Map<String, WordProgress> words;
+  final Map<String, LevelResult> levels;
   int xp;
   int streak;
 
@@ -96,6 +123,14 @@ class Progress {
     w.lastSeen = now;
   }
 
+  /// Records a level exam attempt. A passing score sets the pass date once.
+  void recordExam(String level, {required int scorePercent, required bool passed, required DateTime now}) {
+    final r = levels.putIfAbsent(level, LevelResult.new);
+    r.attempts += 1;
+    if (scorePercent > r.bestScore) r.bestScore = scorePercent;
+    if (passed && r.passedAt == null) r.passedAt = now;
+  }
+
   /// Keys of learned words that are due for review, weakest first.
   List<String> dueWords(DateTime now) {
     final due = words.entries.where((e) => e.value.isDue(now)).toList()
@@ -112,6 +147,7 @@ class Progress {
   Map<String, dynamic> toJson() => {
         'lessons': completedLessons.toList(),
         'words': {for (final e in words.entries) e.key: e.value.toJson()},
+        'levels': {for (final e in levels.entries) e.key: e.value.toJson()},
         'xp': xp,
         'streak': streak,
         if (lastActiveDay != null) 'lastActiveDay': lastActiveDay!.toIso8601String(),
@@ -124,6 +160,10 @@ class Progress {
         words: {
           for (final e in ((json['words'] as Map?) ?? const {}).entries)
             e.key as String: WordProgress.fromJson(e.value as Map<String, dynamic>),
+        },
+        levels: {
+          for (final e in ((json['levels'] as Map?) ?? const {}).entries)
+            e.key as String: LevelResult.fromJson(e.value as Map<String, dynamic>),
         },
         xp: (json['xp'] as num?)?.toInt() ?? 0,
         streak: (json['streak'] as num?)?.toInt() ?? 0,

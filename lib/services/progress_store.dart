@@ -55,6 +55,23 @@ class ProgressStore extends ChangeNotifier {
     await _save();
   }
 
+  LevelResult? levelResult(String level) => progress.levels[level];
+
+  /// Called when a real (not practice) level exam ends.
+  Future<void> completeExam({
+    required String level,
+    required int scorePercent,
+    required bool passed,
+    required int xpEarned,
+  }) async {
+    final now = clock();
+    progress.recordExam(level, scorePercent: scorePercent, passed: passed, now: now);
+    progress.xp += xpEarned;
+    progress.markActive(now);
+    notifyListeners();
+    await _save();
+  }
+
   Future<void> reset() async {
     progress = Progress();
     notifyListeners();

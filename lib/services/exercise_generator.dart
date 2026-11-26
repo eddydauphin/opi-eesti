@@ -112,6 +112,33 @@ class ExerciseGenerator {
     return b.accepted(lang).map(normalizeAnswer).any(aSet.contains);
   }
 
+  /// A level exam: two vocabulary questions per unit (one in each direction)
+  /// plus [sentenceCount] sentence translations spread over the units.
+  /// No listening or matching, so the result does not depend on the voice.
+  List<Exercise> forExam({int wordsPerUnit = 2, int sentenceCount = 10}) {
+    final out = <Exercise>[];
+    for (final unit in course.units) {
+      final words = [...unit.words]..shuffle(_rng);
+      for (var i = 0; i < wordsPerUnit && i < words.length; i++) {
+        out.add(_choice(words[i], course.allWords, etToEn: i.isEven));
+      }
+    }
+    final units = [...course.units]..shuffle(_rng);
+    var i = 0;
+    for (final unit in units) {
+      if (i >= sentenceCount) break;
+      final lessons = [...unit.lessons]..shuffle(_rng);
+      for (final lesson in lessons) {
+        if (lesson.sentences.isEmpty) continue;
+        final s = lesson.sentences[_rng.nextInt(lesson.sentences.length)];
+        out.add(_buildSentence(s, _wordsIn(s, lesson, unit), enToEt: i.isEven));
+        i++;
+        break;
+      }
+    }
+    return out..shuffle(_rng);
+  }
+
   ChoiceExercise _choice(Word word, List<Word> pool, {required bool etToEn}) {
     final answer = etToEn ? word.meaning(lang) : word.et;
     final distractors = <String>{};

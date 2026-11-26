@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 
+import 'package:url_launcher/url_launcher.dart';
+
 import '../app_scope.dart';
 import '../l10n/strings.dart';
+import '../services/update_checker.dart';
 import 'language_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
@@ -14,9 +17,17 @@ class SettingsScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(t.settings)),
       body: ListenableBuilder(
-        listenable: Listenable.merge([scope.tts, scope.settings]),
+        listenable: Listenable.merge([scope.tts, scope.settings, scope.updates]),
         builder: (context, _) {
           final available = scope.tts.isAvailable;
+          final upd = scope.updates;
+          final updText = switch (upd.state) {
+            UpdateState.idle => '',
+            UpdateState.checking => t.checking,
+            UpdateState.upToDate => t.upToDate,
+            UpdateState.available => t.updateAvailable,
+            UpdateState.offline => t.updateCheckFailed,
+          };
           return ListView(
             children: [
               ListTile(
@@ -63,6 +74,23 @@ class SettingsScreen extends StatelessWidget {
                   );
                   if (ok == true) await scope.progress.reset();
                 },
+              ),
+              const Divider(),
+              ListTile(
+                leading: Icon(
+                  upd.state == UpdateState.available ? Icons.system_update : Icons.update,
+                  color: upd.state == UpdateState.available ? Colors.orange : null,
+                ),
+                title: Text(t.checkForUpdates),
+                subtitle: Text('${t.build(UpdateChecker.buildLabel)}${updText.isEmpty ? '' : ' · $updText'}'),
+                trailing: upd.state == UpdateState.available
+                    ? FilledButton(
+                        onPressed: () => launchUrl(Uri.parse(UpdateChecker.apkUrl),
+                            mode: LaunchMode.externalApplication),
+                        child: Text(t.download),
+                      )
+                    : null,
+                onTap: upd.state == UpdateState.checking ? null : upd.check,
               ),
               const Divider(),
               ListTile(
