@@ -83,7 +83,7 @@ void main() {
         known.addAll(tokenize(w.et).map((t) => t.toLowerCase()));
       }
       // Names are allowed; everything else must be vocabulary.
-      const names = {'eddy', 'anna', 'mari'};
+      const names = {'eddy', 'anna', 'mari', 'tallinn', 'tartu', 'pariis'};
       for (final lesson in unit.lessons) {
         for (final s in lesson.sentences) {
           for (final tok in tokenize(s.et)) {

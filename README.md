@@ -15,6 +15,10 @@ is saved on the phone, and nothing needs a connection, so it works on a plane.
   Estonian voice once while online (Settings › System › Languages ›
   Text-to-speech › Google Speech Services) and it then works offline.
 - Grammar tips per unit.
+- 15 units and 45 lessons covering the CEFR A1 syllabus: greetings, numbers,
+  people, food, family, time, home, colours and clothes, in town, shopping,
+  daily life, free time, weather, health, past and future. About 400 words
+  and 260 sentences. An A1 test at the end of the tree is planned.
 - Learner language chosen on first launch (English, French, Spanish) and
   changeable in Settings. Translations, prompts and the interface follow it.
 

@@ -23,6 +23,12 @@ class Strings {
   String get chooseLanguage => this['chooseLanguage'];
   String get chooseLanguageBody => this['chooseLanguageBody'];
   String get review => this['review'];
+  String levelProgress(String level, int done, int total) => this['levelProgress']
+      .replaceAll('{level}', level)
+      .replaceAll('{done}', '$done')
+      .replaceAll('{total}', '$total');
+  String levelTestLocked(String level) => this['levelTestLocked'].replaceAll('{level}', level);
+  String levelDone(String level) => this['levelDone'].replaceAll('{level}', level);
   String wordsDue(int n) => (n == 1 ? this['wordDue'] : this['wordsDue']).replaceAll('{n}', '$n');
   String get tips => this['tips'];
   String lessonMeta(int words, int sentences) => this['lessonMeta']
@@ -75,6 +81,9 @@ class Strings {
       'chooseLanguage': 'I speak…',
       'chooseLanguageBody': 'Pick the language you want to learn Estonian from. You can change it later in Settings.',
       'review': 'Review',
+      'levelProgress': '{level} · {done} of {total} lessons',
+      'levelTestLocked': 'The {level} test unlocks when every lesson is done.',
+      'levelDone': 'All {level} lessons done. The {level} test is coming soon.',
       'wordDue': '{n} word is due for practice',
       'wordsDue': '{n} words are due for practice',
       'tips': 'Tips',
@@ -127,6 +136,9 @@ class Strings {
       'chooseLanguage': 'Je parle…',
       'chooseLanguageBody': "Choisissez la langue à partir de laquelle vous apprenez l'estonien. Vous pourrez la changer dans les réglages.",
       'review': 'Révision',
+      'levelProgress': '{level} · {done} leçons sur {total}',
+      'levelTestLocked': "Le test {level} se débloque quand toutes les leçons sont terminées.",
+      'levelDone': 'Toutes les leçons {level} sont terminées. Le test {level} arrive bientôt.',
       'wordDue': '{n} mot à réviser',
       'wordsDue': '{n} mots à réviser',
       'tips': 'Conseils',
@@ -179,6 +191,9 @@ class Strings {
       'chooseLanguage': 'Yo hablo…',
       'chooseLanguageBody': 'Elige el idioma desde el que quieres aprender estonio. Puedes cambiarlo después en Ajustes.',
       'review': 'Repaso',
+      'levelProgress': '{level} · {done} de {total} lecciones',
+      'levelTestLocked': 'El examen {level} se desbloquea al terminar todas las lecciones.',
+      'levelDone': 'Todas las lecciones {level} terminadas. El examen {level} llegará pronto.',
       'wordDue': '{n} palabra pendiente de repaso',
       'wordsDue': '{n} palabras pendientes de repaso',
       'tips': 'Consejos',

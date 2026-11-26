@@ -22,6 +22,8 @@ class HomeScreen extends StatelessWidget {
         final due = progress.dueWords;
         final t = scope.strings;
         final lang = scope.lang;
+        final doneCount = lessons.where((l) => progress.isLessonDone(l.id)).length;
+        final level = course.units.isEmpty ? 'A1' : course.units.first.level;
         return Scaffold(
           appBar: AppBar(
             title: Text(t.appTitle, style: const TextStyle(fontWeight: FontWeight.w800)),
@@ -40,6 +42,11 @@ class HomeScreen extends StatelessWidget {
           body: ListView(
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
             children: [
+              _LevelCard(
+                title: t.levelProgress(level, doneCount, lessons.length),
+                subtitle: doneCount == lessons.length ? t.levelDone(level) : t.levelTestLocked(level),
+                fraction: lessons.isEmpty ? 0 : doneCount / lessons.length,
+              ),
               if (due.isNotEmpty)
                 _ReviewCard(
                   title: t.review,
@@ -86,6 +93,55 @@ class _Stat extends StatelessWidget {
         const SizedBox(width: 2),
         Text(value, style: const TextStyle(fontWeight: FontWeight.w700)),
       ]),
+    );
+  }
+}
+
+/// Progress through the current CEFR level, with a note about the level
+/// test that unlocks at the end.
+class _LevelCard extends StatelessWidget {
+  const _LevelCard({required this.title, required this.subtitle, required this.fraction});
+  final String title;
+  final String subtitle;
+  final double fraction;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        border: Border.all(color: Colors.grey.shade300, width: 2),
+        borderRadius: BorderRadius.circular(16),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              const Icon(Icons.school, color: estonianBlue),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+              ),
+              Text('${(fraction * 100).round()}%',
+                  style: const TextStyle(fontWeight: FontWeight.w700, color: estonianBlue)),
+            ],
+          ),
+          const SizedBox(height: 10),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(6),
+            child: LinearProgressIndicator(
+              value: fraction,
+              minHeight: 10,
+              backgroundColor: Colors.grey.shade200,
+              color: estonianBlue,
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(subtitle, style: const TextStyle(color: Colors.black54, fontSize: 13)),
+        ],
+      ),
     );
   }
 }

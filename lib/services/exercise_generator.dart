@@ -105,24 +105,28 @@ class ExerciseGenerator {
     return out..shuffle(_rng);
   }
 
+  /// True when two words share any accepted translation, e.g. "sa" and
+  /// "sina" both mean "you": such a pair must never be answer and distractor.
+  bool _synonyms(Word a, Word b) {
+    final aSet = a.accepted(lang).map(normalizeAnswer).toSet();
+    return b.accepted(lang).map(normalizeAnswer).any(aSet.contains);
+  }
+
   ChoiceExercise _choice(Word word, List<Word> pool, {required bool etToEn}) {
     final answer = etToEn ? word.meaning(lang) : word.et;
-    final others = pool.where((w) => w.et != word.et).toList()..shuffle(_rng);
     final distractors = <String>{};
-    for (final o in others) {
-      final text = etToEn ? o.meaning(lang) : o.et;
-      if (text != answer) distractors.add(text);
-      if (distractors.length == 3) break;
-    }
-    // Small units: top up from the whole course.
-    if (distractors.length < 3) {
-      final all = course.allWords.where((w) => w.et != word.et).toList()..shuffle(_rng);
-      for (final o in all) {
+    void collect(List<Word> candidates) {
+      for (final o in candidates) {
+        if (distractors.length == 3) return;
+        if (o.et == word.et || _synonyms(o, word)) continue;
         final text = etToEn ? o.meaning(lang) : o.et;
         if (text != answer) distractors.add(text);
-        if (distractors.length == 3) break;
       }
     }
+
+    collect([...pool]..shuffle(_rng));
+    // Small units: top up from the whole course.
+    if (distractors.length < 3) collect([...course.allWords]..shuffle(_rng));
     final options = [...distractors, answer]..shuffle(_rng);
     final correct = options.indexOf(answer);
     return ChoiceExercise(
@@ -136,8 +140,15 @@ class ExerciseGenerator {
   }
 
   MatchPairsExercise _matchPairs(List<Word> words) {
-    final picked = [...words]..shuffle(_rng);
-    final pairs = [for (final w in picked.take(5)) (w.et, w.meaning(lang))];
+    final shuffled = [...words]..shuffle(_rng);
+    // Keep only words whose meanings cannot be confused with each other.
+    final picked = <Word>[];
+    for (final w in shuffled) {
+      if (picked.length == 5) break;
+      if (picked.any((p) => _synonyms(p, w) || p.meaning(lang) == w.meaning(lang))) continue;
+      picked.add(w);
+    }
+    final pairs = [for (final w in picked) (w.et, w.meaning(lang))];
     return MatchPairsExercise(
       prompt: _s.tapMatchingPairs,
       wordKeys: [for (final p in pairs) p.$1],

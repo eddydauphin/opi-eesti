@@ -412,7 +412,8 @@
             }
           ]
         }
-      ]
+      ],
+      "level": "A1"
     },
     {
       "id": "u2",
@@ -763,7 +764,8 @@
             }
           ]
         }
-      ]
+      ],
+      "level": "A1"
     },
     {
       "id": "u3",
@@ -1287,7 +1289,8 @@
             }
           ]
         }
-      ]
+      ],
+      "level": "A1"
     },
     {
       "id": "u4",
@@ -1771,6 +1774,5999 @@
             }
           ]
         }
+      ],
+      "level": "A1"
+    },
+    {
+      "id": "u5",
+      "title": "Perekond",
+      "level": "A1",
+      "subtitle": {
+        "en": "Family",
+        "fr": "La famille",
+        "es": "Familia"
+      },
+      "tip": {
+        "en": "\"Mul on\" literally means \"on me is\": Estonian has no verb \"to have\". Mul on koer = I have a dog, sul on = you have, tal on = he/she has.",
+        "fr": "« Mul on » signifie littéralement « sur moi est » : l'estonien n'a pas de verbe « avoir ». Mul on koer = j'ai un chien, sul on = tu as, tal on = il/elle a.",
+        "es": "«Mul on» significa literalmente «en mí hay»: el estonio no tiene verbo «tener». Mul on koer = tengo un perro, sul on = tienes, tal on = él/ella tiene."
+      },
+      "lessons": [
+        {
+          "id": "u5l1",
+          "title": "Ema ja isa",
+          "words": [
+            {
+              "et": "ema",
+              "en": "mother",
+              "alt_en": [
+                "mum"
+              ],
+              "fr": "mère",
+              "alt_fr": [
+                "maman"
+              ],
+              "es": "madre",
+              "alt_es": [
+                "mamá"
+              ]
+            },
+            {
+              "et": "isa",
+              "en": "father",
+              "alt_en": [
+                "dad"
+              ],
+              "fr": "père",
+              "alt_fr": [
+                "papa"
+              ],
+              "es": "padre",
+              "alt_es": [
+                "papá"
+              ]
+            },
+            {
+              "et": "vend",
+              "en": "brother",
+              "fr": "frère",
+              "es": "hermano"
+            },
+            {
+              "et": "õde",
+              "en": "sister",
+              "fr": "sœur",
+              "es": "hermana"
+            },
+            {
+              "et": "poeg",
+              "en": "son",
+              "fr": "fils",
+              "es": "hijo"
+            },
+            {
+              "et": "tütar",
+              "en": "daughter",
+              "fr": "fille",
+              "es": "hija"
+            },
+            {
+              "et": "vanemad",
+              "en": "parents",
+              "fr": "parents",
+              "es": "padres"
+            },
+            {
+              "et": "perekond",
+              "en": "family",
+              "fr": "famille",
+              "es": "familia"
+            },
+            {
+              "et": "suur",
+              "en": "big",
+              "alt_en": [
+                "large"
+              ],
+              "fr": "grand",
+              "alt_fr": [
+                "grande"
+              ],
+              "es": "grande"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "See on minu ema.",
+              "en": "This is my mother.",
+              "alt_en": [
+                "This is my mum."
+              ],
+              "fr": "C'est ma mère.",
+              "es": "Esta es mi madre.",
+              "alt_es": [
+                "Es mi madre."
+              ]
+            },
+            {
+              "et": "Minu isa on arst.",
+              "en": "My father is a doctor.",
+              "fr": "Mon père est médecin.",
+              "es": "Mi padre es médico."
+            },
+            {
+              "et": "Minu õde on õpilane.",
+              "en": "My sister is a student.",
+              "fr": "Ma sœur est élève.",
+              "alt_fr": [
+                "Ma sœur est étudiante."
+              ],
+              "es": "Mi hermana es estudiante."
+            },
+            {
+              "et": "Ema ja isa on minu vanemad.",
+              "en": "Mum and dad are my parents.",
+              "alt_en": [
+                "Mother and father are my parents."
+              ],
+              "fr": "Maman et papa sont mes parents.",
+              "es": "Mamá y papá son mis padres."
+            },
+            {
+              "et": "Meie perekond on suur.",
+              "en": "Our family is big.",
+              "fr": "Notre famille est grande.",
+              "es": "Nuestra familia es grande."
+            }
+          ]
+        },
+        {
+          "id": "u5l2",
+          "title": "Mul on",
+          "words": [
+            {
+              "et": "mul on",
+              "en": "I have",
+              "fr": "j'ai",
+              "es": "tengo",
+              "alt_es": [
+                "yo tengo"
+              ]
+            },
+            {
+              "et": "sul on",
+              "en": "you have",
+              "fr": "tu as",
+              "es": "tienes",
+              "alt_es": [
+                "tú tienes"
+              ]
+            },
+            {
+              "et": "tal on",
+              "en": "he has",
+              "alt_en": [
+                "she has"
+              ],
+              "fr": "il a",
+              "alt_fr": [
+                "elle a"
+              ],
+              "es": "él tiene",
+              "alt_es": [
+                "ella tiene"
+              ]
+            },
+            {
+              "et": "vanaema",
+              "en": "grandmother",
+              "alt_en": [
+                "grandma"
+              ],
+              "fr": "grand-mère",
+              "es": "abuela"
+            },
+            {
+              "et": "vanaisa",
+              "en": "grandfather",
+              "alt_en": [
+                "grandpa"
+              ],
+              "fr": "grand-père",
+              "es": "abuelo"
+            },
+            {
+              "et": "abikaasa",
+              "en": "spouse",
+              "alt_en": [
+                "husband",
+                "wife"
+              ],
+              "fr": "époux",
+              "alt_fr": [
+                "épouse",
+                "conjoint"
+              ],
+              "es": "cónyuge",
+              "alt_es": [
+                "esposo",
+                "esposa"
+              ]
+            },
+            {
+              "et": "koer",
+              "en": "dog",
+              "fr": "chien",
+              "es": "perro"
+            },
+            {
+              "et": "kass",
+              "en": "cat",
+              "fr": "chat",
+              "es": "gato"
+            },
+            {
+              "et": "väike",
+              "en": "small",
+              "alt_en": [
+                "little"
+              ],
+              "fr": "petit",
+              "alt_fr": [
+                "petite"
+              ],
+              "es": "pequeño",
+              "alt_es": [
+                "pequeña"
+              ]
+            },
+            {
+              "et": "Tartust",
+              "en": "from Tartu",
+              "fr": "de Tartu",
+              "es": "de Tartu"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Mul on vend ja õde.",
+              "en": "I have a brother and a sister.",
+              "fr": "J'ai un frère et une sœur.",
+              "es": "Tengo un hermano y una hermana."
+            },
+            {
+              "et": "Kas sul on lapsed?",
+              "en": "Do you have children?",
+              "fr": "As-tu des enfants ?",
+              "alt_fr": [
+                "Tu as des enfants ?"
+              ],
+              "es": "¿Tienes hijos?",
+              "alt_es": [
+                "¿Tienes niños?"
+              ]
+            },
+            {
+              "et": "Tal on väike koer.",
+              "en": "He has a small dog.",
+              "alt_en": [
+                "She has a small dog."
+              ],
+              "fr": "Il a un petit chien.",
+              "alt_fr": [
+                "Elle a un petit chien."
+              ],
+              "es": "Él tiene un perro pequeño.",
+              "alt_es": [
+                "Ella tiene un perro pequeño.",
+                "Tiene un perro pequeño."
+              ]
+            },
+            {
+              "et": "Mul on kass.",
+              "en": "I have a cat.",
+              "fr": "J'ai un chat.",
+              "es": "Tengo un gato."
+            },
+            {
+              "et": "Minu vanaema on Tartust.",
+              "en": "My grandmother is from Tartu.",
+              "fr": "Ma grand-mère est de Tartu.",
+              "es": "Mi abuela es de Tartu."
+            }
+          ]
+        },
+        {
+          "id": "u5l3",
+          "title": "Kes see on?",
+          "words": [
+            {
+              "et": "minu",
+              "en": "my",
+              "fr": "mon",
+              "alt_fr": [
+                "ma",
+                "mes"
+              ],
+              "es": "mi"
+            },
+            {
+              "et": "sinu",
+              "en": "your",
+              "fr": "ton",
+              "alt_fr": [
+                "ta",
+                "tes"
+              ],
+              "es": "tu"
+            },
+            {
+              "et": "noor",
+              "en": "young",
+              "fr": "jeune",
+              "es": "joven"
+            },
+            {
+              "et": "vana",
+              "en": "old",
+              "fr": "vieux",
+              "alt_fr": [
+                "vieille",
+                "âgé"
+              ],
+              "es": "viejo",
+              "alt_es": [
+                "vieja",
+                "mayor"
+              ]
+            },
+            {
+              "et": "ilus",
+              "en": "beautiful",
+              "alt_en": [
+                "pretty"
+              ],
+              "fr": "beau",
+              "alt_fr": [
+                "belle",
+                "joli"
+              ],
+              "es": "bonito",
+              "alt_es": [
+                "bonita",
+                "hermoso",
+                "hermosa",
+                "guapo",
+                "guapa"
+              ]
+            },
+            {
+              "et": "hea",
+              "en": "good",
+              "fr": "bon",
+              "alt_fr": [
+                "bonne"
+              ],
+              "es": "bueno",
+              "alt_es": [
+                "buena"
+              ]
+            },
+            {
+              "et": "kes see on?",
+              "en": "who is this?",
+              "fr": "qui est-ce ?",
+              "alt_fr": [
+                "qui c'est ?"
+              ],
+              "es": "¿quién es?",
+              "alt_es": [
+                "¿quién es este?"
+              ]
+            },
+            {
+              "et": "ka",
+              "en": "also",
+              "alt_en": [
+                "too"
+              ],
+              "fr": "aussi",
+              "es": "también"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Kes see on?",
+              "en": "Who is this?",
+              "fr": "Qui est-ce ?",
+              "alt_fr": [
+                "Qui c'est ?"
+              ],
+              "es": "¿Quién es?",
+              "alt_es": [
+                "¿Quién es este?"
+              ]
+            },
+            {
+              "et": "See on minu vend.",
+              "en": "This is my brother.",
+              "fr": "C'est mon frère.",
+              "es": "Este es mi hermano.",
+              "alt_es": [
+                "Es mi hermano."
+              ]
+            },
+            {
+              "et": "Sinu ema on noor.",
+              "en": "Your mother is young.",
+              "fr": "Ta mère est jeune.",
+              "es": "Tu madre es joven."
+            },
+            {
+              "et": "Minu vanaisa on vana.",
+              "en": "My grandfather is old.",
+              "fr": "Mon grand-père est vieux.",
+              "alt_fr": [
+                "Mon grand-père est âgé."
+              ],
+              "es": "Mi abuelo es viejo.",
+              "alt_es": [
+                "Mi abuelo es mayor."
+              ]
+            },
+            {
+              "et": "Sinu õde on ilus.",
+              "en": "Your sister is beautiful.",
+              "alt_en": [
+                "Your sister is pretty."
+              ],
+              "fr": "Ta sœur est belle.",
+              "alt_fr": [
+                "Ta sœur est jolie."
+              ],
+              "es": "Tu hermana es guapa.",
+              "alt_es": [
+                "Tu hermana es bonita.",
+                "Tu hermana es hermosa."
+              ]
+            },
+            {
+              "et": "Minu sõber on ka eestlane.",
+              "en": "My friend is also Estonian.",
+              "fr": "Mon ami est aussi Estonien.",
+              "alt_fr": [
+                "Mon amie est aussi Estonienne."
+              ],
+              "es": "Mi amigo también es estonio.",
+              "alt_es": [
+                "Mi amiga también es estonia."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "title": "Aeg",
+      "level": "A1",
+      "subtitle": {
+        "en": "Time",
+        "fr": "Le temps",
+        "es": "El tiempo"
+      },
+      "tip": {
+        "en": "Tens are built with -kümmend: kakskümmend (20), kolmkümmend (30). Teens take -teist: üksteist (11), kaksteist (12). Half hours look forward: \"pool kolm\" (half three) means 2:30.",
+        "fr": "Les dizaines se forment avec -kümmend : kakskümmend (20), kolmkümmend (30). De 11 à 19, -teist : üksteist (11), kaksteist (12). Les demi-heures regardent vers l'heure suivante : « pool kolm » (demi trois) veut dire 2 h 30.",
+        "es": "Las decenas se forman con -kümmend: kakskümmend (20), kolmkümmend (30). Del 11 al 19, -teist: üksteist (11), kaksteist (12). Las medias horas miran a la hora siguiente: «pool kolm» (media tres) significa las 2:30."
+      },
+      "lessons": [
+        {
+          "id": "u6l1",
+          "title": "Suured numbrid",
+          "words": [
+            {
+              "et": "üksteist",
+              "en": "eleven",
+              "fr": "onze",
+              "es": "once"
+            },
+            {
+              "et": "kaksteist",
+              "en": "twelve",
+              "fr": "douze",
+              "es": "doce"
+            },
+            {
+              "et": "kolmteist",
+              "en": "thirteen",
+              "fr": "treize",
+              "es": "trece"
+            },
+            {
+              "et": "kakskümmend",
+              "en": "twenty",
+              "fr": "vingt",
+              "es": "veinte"
+            },
+            {
+              "et": "kolmkümmend",
+              "en": "thirty",
+              "fr": "trente",
+              "es": "treinta"
+            },
+            {
+              "et": "viiskümmend",
+              "en": "fifty",
+              "fr": "cinquante",
+              "es": "cincuenta"
+            },
+            {
+              "et": "sada",
+              "en": "hundred",
+              "alt_en": [
+                "one hundred"
+              ],
+              "fr": "cent",
+              "es": "cien"
+            },
+            {
+              "et": "tuhat",
+              "en": "thousand",
+              "alt_en": [
+                "one thousand"
+              ],
+              "fr": "mille",
+              "es": "mil"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Kümme ja üks on üksteist.",
+              "en": "Ten and one is eleven.",
+              "alt_en": [
+                "Ten and one are eleven."
+              ],
+              "fr": "Dix et un font onze.",
+              "alt_fr": [
+                "Dix plus un égale onze."
+              ],
+              "es": "Diez y uno son once.",
+              "alt_es": [
+                "Diez más uno es once."
+              ]
+            },
+            {
+              "et": "Kümme ja kaks on kaksteist.",
+              "en": "Ten and two is twelve.",
+              "alt_en": [
+                "Ten and two are twelve."
+              ],
+              "fr": "Dix et deux font douze.",
+              "alt_fr": [
+                "Dix plus deux égale douze."
+              ],
+              "es": "Diez y dos son doce.",
+              "alt_es": [
+                "Diez más dos es doce."
+              ]
+            },
+            {
+              "et": "Kakskümmend eurot, palun.",
+              "en": "Twenty euros, please.",
+              "fr": "Vingt euros, s'il vous plaît.",
+              "es": "Veinte euros, por favor."
+            },
+            {
+              "et": "See maksab sada eurot.",
+              "en": "This costs a hundred euros.",
+              "alt_en": [
+                "It costs one hundred euros.",
+                "This costs one hundred euros."
+              ],
+              "fr": "Ça coûte cent euros.",
+              "alt_fr": [
+                "Cela coûte cent euros."
+              ],
+              "es": "Esto cuesta cien euros.",
+              "alt_es": [
+                "Cuesta cien euros."
+              ]
+            },
+            {
+              "et": "Kolmkümmend ja kakskümmend on viiskümmend.",
+              "en": "Thirty and twenty is fifty.",
+              "alt_en": [
+                "Thirty and twenty are fifty."
+              ],
+              "fr": "Trente et vingt font cinquante.",
+              "alt_fr": [
+                "Trente plus vingt égale cinquante."
+              ],
+              "es": "Treinta y veinte son cincuenta.",
+              "alt_es": [
+                "Treinta más veinte es cincuenta."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u6l2",
+          "title": "Mis kell on?",
+          "words": [
+            {
+              "et": "mis kell on?",
+              "en": "what time is it?",
+              "fr": "quelle heure est-il ?",
+              "alt_fr": [
+                "il est quelle heure ?"
+              ],
+              "es": "¿qué hora es?"
+            },
+            {
+              "et": "kell",
+              "en": "clock",
+              "alt_en": [
+                "o'clock",
+                "time"
+              ],
+              "fr": "heure",
+              "alt_fr": [
+                "horloge"
+              ],
+              "es": "hora",
+              "alt_es": [
+                "reloj"
+              ]
+            },
+            {
+              "et": "pool",
+              "en": "half",
+              "fr": "demi",
+              "alt_fr": [
+                "demie",
+                "moitié"
+              ],
+              "es": "media",
+              "alt_es": [
+                "medio"
+              ]
+            },
+            {
+              "et": "hommikul",
+              "en": "in the morning",
+              "fr": "le matin",
+              "es": "por la mañana"
+            },
+            {
+              "et": "õhtul",
+              "en": "in the evening",
+              "fr": "le soir",
+              "es": "por la tarde",
+              "alt_es": [
+                "por la noche"
+              ]
+            },
+            {
+              "et": "täna",
+              "en": "today",
+              "fr": "aujourd'hui",
+              "es": "hoy"
+            },
+            {
+              "et": "homme",
+              "en": "tomorrow",
+              "fr": "demain",
+              "es": "mañana"
+            },
+            {
+              "et": "eile",
+              "en": "yesterday",
+              "fr": "hier",
+              "es": "ayer"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Mis kell on?",
+              "en": "What time is it?",
+              "fr": "Quelle heure est-il ?",
+              "alt_fr": [
+                "Il est quelle heure ?"
+              ],
+              "es": "¿Qué hora es?"
+            },
+            {
+              "et": "Kell on kaks.",
+              "en": "It is two o'clock.",
+              "alt_en": [
+                "It's two o'clock.",
+                "It is two."
+              ],
+              "fr": "Il est deux heures.",
+              "es": "Son las dos."
+            },
+            {
+              "et": "Kell on pool kolm.",
+              "en": "It is half past two.",
+              "alt_en": [
+                "It's half past two.",
+                "It is two thirty."
+              ],
+              "fr": "Il est deux heures et demie.",
+              "es": "Son las dos y media."
+            },
+            {
+              "et": "Hommikul ma joon kohvi.",
+              "en": "In the morning I drink coffee.",
+              "alt_en": [
+                "I drink coffee in the morning."
+              ],
+              "fr": "Le matin, je bois du café.",
+              "alt_fr": [
+                "Le matin je bois du café."
+              ],
+              "es": "Por la mañana bebo café.",
+              "alt_es": [
+                "Por la mañana yo bebo café."
+              ]
+            },
+            {
+              "et": "Õhtul ma söön leiba.",
+              "en": "In the evening I eat bread.",
+              "alt_en": [
+                "I eat bread in the evening."
+              ],
+              "fr": "Le soir, je mange du pain.",
+              "alt_fr": [
+                "Le soir je mange du pain."
+              ],
+              "es": "Por la noche como pan.",
+              "alt_es": [
+                "Por la tarde como pan."
+              ]
+            },
+            {
+              "et": "Homme ma olen kohvikus.",
+              "en": "Tomorrow I am in the café.",
+              "alt_en": [
+                "Tomorrow I am at the café.",
+                "Tomorrow I'm at the café."
+              ],
+              "fr": "Demain, je suis au café.",
+              "alt_fr": [
+                "Demain je suis au café."
+              ],
+              "es": "Mañana estoy en la cafetería.",
+              "alt_es": [
+                "Mañana estoy en el café."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u6l3",
+          "title": "Nädalapäevad",
+          "words": [
+            {
+              "et": "esmaspäev",
+              "en": "Monday",
+              "fr": "lundi",
+              "es": "lunes"
+            },
+            {
+              "et": "teisipäev",
+              "en": "Tuesday",
+              "fr": "mardi",
+              "es": "martes"
+            },
+            {
+              "et": "kolmapäev",
+              "en": "Wednesday",
+              "fr": "mercredi",
+              "es": "miércoles"
+            },
+            {
+              "et": "neljapäev",
+              "en": "Thursday",
+              "fr": "jeudi",
+              "es": "jueves"
+            },
+            {
+              "et": "reede",
+              "en": "Friday",
+              "fr": "vendredi",
+              "es": "viernes"
+            },
+            {
+              "et": "laupäev",
+              "en": "Saturday",
+              "fr": "samedi",
+              "es": "sábado"
+            },
+            {
+              "et": "pühapäev",
+              "en": "Sunday",
+              "fr": "dimanche",
+              "es": "domingo"
+            },
+            {
+              "et": "päev",
+              "en": "day",
+              "fr": "jour",
+              "alt_fr": [
+                "journée"
+              ],
+              "es": "día"
+            },
+            {
+              "et": "oli",
+              "en": "was",
+              "fr": "était",
+              "alt_fr": [
+                "a été"
+              ],
+              "es": "era",
+              "alt_es": [
+                "fue",
+                "estaba"
+              ]
+            },
+            {
+              "et": "mis päev täna on?",
+              "en": "what day is it today?",
+              "fr": "quel jour sommes-nous ?",
+              "alt_fr": [
+                "on est quel jour ?"
+              ],
+              "es": "¿qué día es hoy?"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Mis päev täna on?",
+              "en": "What day is it today?",
+              "fr": "Quel jour sommes-nous ?",
+              "alt_fr": [
+                "On est quel jour aujourd'hui ?",
+                "Quel jour est-ce aujourd'hui ?"
+              ],
+              "es": "¿Qué día es hoy?"
+            },
+            {
+              "et": "Täna on esmaspäev.",
+              "en": "Today is Monday.",
+              "fr": "Aujourd'hui, c'est lundi.",
+              "alt_fr": [
+                "Aujourd'hui c'est lundi.",
+                "Nous sommes lundi."
+              ],
+              "es": "Hoy es lunes."
+            },
+            {
+              "et": "Homme on teisipäev.",
+              "en": "Tomorrow is Tuesday.",
+              "fr": "Demain, c'est mardi.",
+              "alt_fr": [
+                "Demain c'est mardi."
+              ],
+              "es": "Mañana es martes."
+            },
+            {
+              "et": "Eile oli pühapäev.",
+              "en": "Yesterday was Sunday.",
+              "fr": "Hier, c'était dimanche.",
+              "alt_fr": [
+                "Hier c'était dimanche."
+              ],
+              "es": "Ayer fue domingo.",
+              "alt_es": [
+                "Ayer era domingo."
+              ]
+            },
+            {
+              "et": "Reede on hea päev.",
+              "en": "Friday is a good day.",
+              "fr": "Vendredi est un bon jour.",
+              "alt_fr": [
+                "Le vendredi est un bon jour."
+              ],
+              "es": "El viernes es un buen día.",
+              "alt_es": [
+                "Viernes es un buen día."
+              ]
+            },
+            {
+              "et": "Laupäev ja pühapäev.",
+              "en": "Saturday and Sunday.",
+              "fr": "Samedi et dimanche.",
+              "es": "Sábado y domingo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u7",
+      "title": "Kodu",
+      "level": "A1",
+      "subtitle": {
+        "en": "Home",
+        "fr": "La maison",
+        "es": "La casa"
+      },
+      "tip": {
+        "en": "\"On\" means \"is\" and also \"there is\". To say something is not there or you do not have it, use \"ei ole\" and put the thing in the partitive: mul ei ole autot (I don't have a car).",
+        "fr": "« On » signifie « est » mais aussi « il y a ». Pour dire que quelque chose n'est pas là ou que vous ne l'avez pas, on utilise « ei ole » avec le partitif : mul ei ole autot (je n'ai pas de voiture).",
+        "es": "«On» significa «es» y también «hay». Para decir que algo no está o que no lo tienes, se usa «ei ole» con el partitivo: mul ei ole autot (no tengo coche)."
+      },
+      "lessons": [
+        {
+          "id": "u7l1",
+          "title": "Minu kodu",
+          "words": [
+            {
+              "et": "kodu",
+              "en": "home",
+              "fr": "chez-soi",
+              "alt_fr": [
+                "maison",
+                "foyer",
+                "chez moi"
+              ],
+              "es": "hogar",
+              "alt_es": [
+                "casa"
+              ]
+            },
+            {
+              "et": "maja",
+              "en": "house",
+              "fr": "maison",
+              "es": "casa"
+            },
+            {
+              "et": "korter",
+              "en": "apartment",
+              "alt_en": [
+                "flat"
+              ],
+              "fr": "appartement",
+              "es": "apartamento",
+              "alt_es": [
+                "piso"
+              ]
+            },
+            {
+              "et": "tuba",
+              "en": "room",
+              "fr": "chambre",
+              "alt_fr": [
+                "pièce"
+              ],
+              "es": "habitación",
+              "alt_es": [
+                "cuarto"
+              ]
+            },
+            {
+              "et": "köök",
+              "en": "kitchen",
+              "fr": "cuisine",
+              "es": "cocina"
+            },
+            {
+              "et": "magamistuba",
+              "en": "bedroom",
+              "fr": "chambre à coucher",
+              "es": "dormitorio"
+            },
+            {
+              "et": "vannituba",
+              "en": "bathroom",
+              "fr": "salle de bain",
+              "alt_fr": [
+                "salle de bains"
+              ],
+              "es": "baño",
+              "alt_es": [
+                "cuarto de baño"
+              ]
+            },
+            {
+              "et": "kodus",
+              "en": "at home",
+              "fr": "à la maison",
+              "alt_fr": [
+                "chez moi"
+              ],
+              "es": "en casa"
+            },
+            {
+              "et": "kus",
+              "en": "where",
+              "fr": "où",
+              "es": "dónde"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Kus sa oled?",
+              "en": "Where are you?",
+              "fr": "Où es-tu ?",
+              "alt_fr": [
+                "Tu es où ?"
+              ],
+              "es": "¿Dónde estás?"
+            },
+            {
+              "et": "Ma olen kodus.",
+              "en": "I am at home.",
+              "alt_en": [
+                "I'm at home."
+              ],
+              "fr": "Je suis à la maison.",
+              "alt_fr": [
+                "Je suis chez moi."
+              ],
+              "es": "Estoy en casa."
+            },
+            {
+              "et": "Minu kodu on väike korter.",
+              "en": "My home is a small apartment.",
+              "alt_en": [
+                "My home is a small flat."
+              ],
+              "fr": "Ma maison est un petit appartement.",
+              "alt_fr": [
+                "Chez moi, c'est un petit appartement."
+              ],
+              "es": "Mi casa es un apartamento pequeño.",
+              "alt_es": [
+                "Mi casa es un piso pequeño."
+              ]
+            },
+            {
+              "et": "Köök on suur.",
+              "en": "The kitchen is big.",
+              "fr": "La cuisine est grande.",
+              "es": "La cocina es grande."
+            },
+            {
+              "et": "Kus on vannituba?",
+              "en": "Where is the bathroom?",
+              "fr": "Où est la salle de bain ?",
+              "alt_fr": [
+                "Où sont les toilettes ?"
+              ],
+              "es": "¿Dónde está el baño?"
+            },
+            {
+              "et": "See on minu tuba.",
+              "en": "This is my room.",
+              "fr": "C'est ma chambre.",
+              "es": "Esta es mi habitación.",
+              "alt_es": [
+                "Este es mi cuarto."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u7l2",
+          "title": "Toas",
+          "words": [
+            {
+              "et": "laud",
+              "en": "table",
+              "fr": "table",
+              "es": "mesa"
+            },
+            {
+              "et": "laual",
+              "en": "on the table",
+              "fr": "sur la table",
+              "es": "en la mesa",
+              "alt_es": [
+                "sobre la mesa"
+              ]
+            },
+            {
+              "et": "tool",
+              "en": "chair",
+              "fr": "chaise",
+              "es": "silla"
+            },
+            {
+              "et": "voodi",
+              "en": "bed",
+              "fr": "lit",
+              "es": "cama"
+            },
+            {
+              "et": "aken",
+              "en": "window",
+              "fr": "fenêtre",
+              "es": "ventana"
+            },
+            {
+              "et": "uks",
+              "en": "door",
+              "fr": "porte",
+              "es": "puerta"
+            },
+            {
+              "et": "raamat",
+              "en": "book",
+              "fr": "livre",
+              "es": "libro"
+            },
+            {
+              "et": "telefon",
+              "en": "phone",
+              "alt_en": [
+                "telephone"
+              ],
+              "fr": "téléphone",
+              "es": "teléfono"
+            },
+            {
+              "et": "siin",
+              "en": "here",
+              "fr": "ici",
+              "es": "aquí"
+            },
+            {
+              "et": "seal",
+              "en": "there",
+              "fr": "là",
+              "alt_fr": [
+                "là-bas"
+              ],
+              "es": "allí",
+              "alt_es": [
+                "ahí"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Laud on siin.",
+              "en": "The table is here.",
+              "fr": "La table est ici.",
+              "es": "La mesa está aquí."
+            },
+            {
+              "et": "Voodi on seal.",
+              "en": "The bed is there.",
+              "fr": "Le lit est là.",
+              "alt_fr": [
+                "Le lit est là-bas."
+              ],
+              "es": "La cama está allí.",
+              "alt_es": [
+                "La cama está ahí."
+              ]
+            },
+            {
+              "et": "Kus on minu telefon?",
+              "en": "Where is my phone?",
+              "fr": "Où est mon téléphone ?",
+              "es": "¿Dónde está mi teléfono?"
+            },
+            {
+              "et": "Telefon on laual.",
+              "en": "The phone is on the table.",
+              "fr": "Le téléphone est sur la table.",
+              "es": "El teléfono está en la mesa.",
+              "alt_es": [
+                "El teléfono está sobre la mesa."
+              ]
+            },
+            {
+              "et": "Aken on suur ja uks on väike.",
+              "en": "The window is big and the door is small.",
+              "fr": "La fenêtre est grande et la porte est petite.",
+              "es": "La ventana es grande y la puerta es pequeña."
+            },
+            {
+              "et": "Raamat on siin.",
+              "en": "The book is here.",
+              "fr": "Le livre est ici.",
+              "es": "El libro está aquí."
+            }
+          ]
+        },
+        {
+          "id": "u7l3",
+          "title": "Kas sul on auto?",
+          "words": [
+            {
+              "et": "ei ole",
+              "en": "is not",
+              "alt_en": [
+                "there is no",
+                "isn't"
+              ],
+              "fr": "n'est pas",
+              "alt_fr": [
+                "il n'y a pas"
+              ],
+              "es": "no es",
+              "alt_es": [
+                "no está",
+                "no hay"
+              ]
+            },
+            {
+              "et": "mul ei ole",
+              "en": "I don't have",
+              "alt_en": [
+                "I do not have"
+              ],
+              "fr": "je n'ai pas",
+              "es": "no tengo"
+            },
+            {
+              "et": "uus",
+              "en": "new",
+              "fr": "nouveau",
+              "alt_fr": [
+                "nouvelle",
+                "neuf"
+              ],
+              "es": "nuevo",
+              "alt_es": [
+                "nueva"
+              ]
+            },
+            {
+              "et": "auto",
+              "en": "car",
+              "fr": "voiture",
+              "es": "coche",
+              "alt_es": [
+                "auto",
+                "carro"
+              ]
+            },
+            {
+              "et": "autot",
+              "en": "car (object)",
+              "alt_en": [
+                "car"
+              ],
+              "fr": "voiture (complément)",
+              "alt_fr": [
+                "de voiture"
+              ],
+              "es": "coche (objeto)",
+              "alt_es": [
+                "coche"
+              ]
+            },
+            {
+              "et": "jalgratas",
+              "en": "bicycle",
+              "alt_en": [
+                "bike"
+              ],
+              "fr": "vélo",
+              "alt_fr": [
+                "bicyclette"
+              ],
+              "es": "bicicleta",
+              "alt_es": [
+                "bici"
+              ]
+            },
+            {
+              "et": "arvuti",
+              "en": "computer",
+              "fr": "ordinateur",
+              "es": "ordenador",
+              "alt_es": [
+                "computadora"
+              ]
+            },
+            {
+              "et": "televiisor",
+              "en": "television",
+              "alt_en": [
+                "TV"
+              ],
+              "fr": "télévision",
+              "alt_fr": [
+                "télé"
+              ],
+              "es": "televisor",
+              "alt_es": [
+                "televisión",
+                "tele"
+              ]
+            },
+            {
+              "et": "aed",
+              "en": "garden",
+              "fr": "jardin",
+              "es": "jardín"
+            },
+            {
+              "et": "majas",
+              "en": "in the house",
+              "fr": "dans la maison",
+              "es": "en la casa"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Kas sul on auto?",
+              "en": "Do you have a car?",
+              "fr": "As-tu une voiture ?",
+              "alt_fr": [
+                "Tu as une voiture ?"
+              ],
+              "es": "¿Tienes coche?",
+              "alt_es": [
+                "¿Tienes un coche?"
+              ]
+            },
+            {
+              "et": "Ei, mul ei ole autot.",
+              "en": "No, I don't have a car.",
+              "alt_en": [
+                "No, I do not have a car."
+              ],
+              "fr": "Non, je n'ai pas de voiture.",
+              "es": "No, no tengo coche."
+            },
+            {
+              "et": "Mul on jalgratas ja arvuti.",
+              "en": "I have a bicycle and a computer.",
+              "alt_en": [
+                "I have a bike and a computer."
+              ],
+              "fr": "J'ai un vélo et un ordinateur.",
+              "es": "Tengo una bicicleta y un ordenador.",
+              "alt_es": [
+                "Tengo una bici y una computadora."
+              ]
+            },
+            {
+              "et": "Televiisor ei ole uus.",
+              "en": "The television is not new.",
+              "alt_en": [
+                "The TV is not new.",
+                "The TV isn't new."
+              ],
+              "fr": "La télévision n'est pas neuve.",
+              "alt_fr": [
+                "La télé n'est pas neuve."
+              ],
+              "es": "El televisor no es nuevo.",
+              "alt_es": [
+                "La televisión no es nueva."
+              ]
+            },
+            {
+              "et": "Majas on suur aed.",
+              "en": "There is a big garden in the house.",
+              "alt_en": [
+                "The house has a big garden."
+              ],
+              "fr": "Dans la maison, il y a un grand jardin.",
+              "alt_fr": [
+                "Il y a un grand jardin dans la maison."
+              ],
+              "es": "En la casa hay un jardín grande.",
+              "alt_es": [
+                "Hay un jardín grande en la casa."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u8",
+      "title": "Värvid ja riided",
+      "level": "A1",
+      "subtitle": {
+        "en": "Colours and clothes",
+        "fr": "Couleurs et vêtements",
+        "es": "Colores y ropa"
+      },
+      "tip": {
+        "en": "Adjectives agree with their noun in number: must särk (black shirt) but mustad püksid (black trousers). Plurals end in -d.",
+        "fr": "L'adjectif s'accorde en nombre avec le nom : must särk (chemise noire) mais mustad püksid (pantalon noir, pluriel en estonien). Le pluriel se termine en -d.",
+        "es": "El adjetivo concuerda en número con el sustantivo: must särk (camisa negra) pero mustad püksid (pantalones negros). El plural termina en -d."
+      },
+      "lessons": [
+        {
+          "id": "u8l1",
+          "title": "Värvid",
+          "words": [
+            {
+              "et": "punane",
+              "en": "red",
+              "fr": "rouge",
+              "es": "rojo",
+              "alt_es": [
+                "roja"
+              ]
+            },
+            {
+              "et": "sinine",
+              "en": "blue",
+              "fr": "bleu",
+              "alt_fr": [
+                "bleue"
+              ],
+              "es": "azul"
+            },
+            {
+              "et": "must",
+              "en": "black",
+              "fr": "noir",
+              "alt_fr": [
+                "noire"
+              ],
+              "es": "negro",
+              "alt_es": [
+                "negra"
+              ]
+            },
+            {
+              "et": "valge",
+              "en": "white",
+              "fr": "blanc",
+              "alt_fr": [
+                "blanche"
+              ],
+              "es": "blanco",
+              "alt_es": [
+                "blanca"
+              ]
+            },
+            {
+              "et": "roheline",
+              "en": "green",
+              "fr": "vert",
+              "alt_fr": [
+                "verte"
+              ],
+              "es": "verde"
+            },
+            {
+              "et": "kollane",
+              "en": "yellow",
+              "fr": "jaune",
+              "es": "amarillo",
+              "alt_es": [
+                "amarilla"
+              ]
+            },
+            {
+              "et": "pruun",
+              "en": "brown",
+              "fr": "marron",
+              "alt_fr": [
+                "brun"
+              ],
+              "es": "marrón",
+              "alt_es": [
+                "café"
+              ]
+            },
+            {
+              "et": "mis värvi?",
+              "en": "what colour?",
+              "alt_en": [
+                "what color?"
+              ],
+              "fr": "de quelle couleur ?",
+              "es": "¿de qué color?"
+            },
+            {
+              "et": "taevas",
+              "en": "sky",
+              "fr": "ciel",
+              "es": "cielo"
+            },
+            {
+              "et": "lipp",
+              "en": "flag",
+              "fr": "drapeau",
+              "es": "bandera"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Mis värvi on auto?",
+              "en": "What colour is the car?",
+              "alt_en": [
+                "What color is the car?"
+              ],
+              "fr": "De quelle couleur est la voiture ?",
+              "es": "¿De qué color es el coche?"
+            },
+            {
+              "et": "Auto on punane.",
+              "en": "The car is red.",
+              "fr": "La voiture est rouge.",
+              "es": "El coche es rojo."
+            },
+            {
+              "et": "Taevas on sinine.",
+              "en": "The sky is blue.",
+              "fr": "Le ciel est bleu.",
+              "es": "El cielo es azul."
+            },
+            {
+              "et": "Lipp on sinine, must ja valge.",
+              "en": "The flag is blue, black and white.",
+              "fr": "Le drapeau est bleu, noir et blanc.",
+              "es": "La bandera es azul, negra y blanca."
+            },
+            {
+              "et": "Õun on roheline.",
+              "en": "The apple is green.",
+              "fr": "La pomme est verte.",
+              "es": "La manzana es verde."
+            },
+            {
+              "et": "Piim on valge.",
+              "en": "Milk is white.",
+              "alt_en": [
+                "The milk is white."
+              ],
+              "fr": "Le lait est blanc.",
+              "es": "La leche es blanca."
+            }
+          ]
+        },
+        {
+          "id": "u8l2",
+          "title": "Riided",
+          "words": [
+            {
+              "et": "riided",
+              "en": "clothes",
+              "fr": "vêtements",
+              "es": "ropa"
+            },
+            {
+              "et": "särk",
+              "en": "shirt",
+              "fr": "chemise",
+              "es": "camisa"
+            },
+            {
+              "et": "püksid",
+              "en": "trousers",
+              "alt_en": [
+                "pants"
+              ],
+              "fr": "pantalon",
+              "es": "pantalones",
+              "alt_es": [
+                "pantalón"
+              ]
+            },
+            {
+              "et": "kleit",
+              "en": "dress",
+              "fr": "robe",
+              "es": "vestido"
+            },
+            {
+              "et": "jope",
+              "en": "jacket",
+              "fr": "veste",
+              "alt_fr": [
+                "blouson"
+              ],
+              "es": "chaqueta"
+            },
+            {
+              "et": "kingad",
+              "en": "shoes",
+              "fr": "chaussures",
+              "es": "zapatos"
+            },
+            {
+              "et": "müts",
+              "en": "hat",
+              "alt_en": [
+                "cap"
+              ],
+              "fr": "bonnet",
+              "alt_fr": [
+                "chapeau"
+              ],
+              "es": "gorro",
+              "alt_es": [
+                "sombrero"
+              ]
+            },
+            {
+              "et": "sall",
+              "en": "scarf",
+              "fr": "écharpe",
+              "es": "bufanda"
+            },
+            {
+              "et": "mustad",
+              "en": "black (plural)",
+              "alt_en": [
+                "black"
+              ],
+              "fr": "noirs",
+              "alt_fr": [
+                "noires"
+              ],
+              "es": "negros",
+              "alt_es": [
+                "negras"
+              ]
+            },
+            {
+              "et": "need",
+              "en": "these",
+              "alt_en": [
+                "those"
+              ],
+              "fr": "ceux-ci",
+              "alt_fr": [
+                "celles-ci",
+                "ce sont"
+              ],
+              "es": "estos",
+              "alt_es": [
+                "estas",
+                "esos"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Minu särk on must.",
+              "en": "My shirt is black.",
+              "fr": "Ma chemise est noire.",
+              "es": "Mi camisa es negra."
+            },
+            {
+              "et": "Sinu kleit on ilus.",
+              "en": "Your dress is beautiful.",
+              "alt_en": [
+                "Your dress is pretty."
+              ],
+              "fr": "Ta robe est belle.",
+              "alt_fr": [
+                "Ta robe est jolie."
+              ],
+              "es": "Tu vestido es bonito.",
+              "alt_es": [
+                "Tu vestido es hermoso."
+              ]
+            },
+            {
+              "et": "Müts on kollane.",
+              "en": "The hat is yellow.",
+              "alt_en": [
+                "The cap is yellow."
+              ],
+              "fr": "Le bonnet est jaune.",
+              "alt_fr": [
+                "Le chapeau est jaune."
+              ],
+              "es": "El gorro es amarillo.",
+              "alt_es": [
+                "El sombrero es amarillo."
+              ]
+            },
+            {
+              "et": "Jope on sinine ja püksid on mustad.",
+              "en": "The jacket is blue and the trousers are black.",
+              "alt_en": [
+                "The jacket is blue and the pants are black."
+              ],
+              "fr": "La veste est bleue et le pantalon est noir.",
+              "es": "La chaqueta es azul y los pantalones son negros."
+            },
+            {
+              "et": "Kus on minu kingad?",
+              "en": "Where are my shoes?",
+              "fr": "Où sont mes chaussures ?",
+              "es": "¿Dónde están mis zapatos?"
+            },
+            {
+              "et": "Need on minu riided.",
+              "en": "These are my clothes.",
+              "fr": "Ce sont mes vêtements.",
+              "es": "Esta es mi ropa.",
+              "alt_es": [
+                "Estos son mi ropa."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u8l3",
+          "title": "Suur või väike",
+          "words": [
+            {
+              "et": "või",
+              "en": "or",
+              "fr": "ou",
+              "es": "o"
+            },
+            {
+              "et": "pikk",
+              "en": "long",
+              "alt_en": [
+                "tall"
+              ],
+              "fr": "long",
+              "alt_fr": [
+                "longue",
+                "grand"
+              ],
+              "es": "largo",
+              "alt_es": [
+                "larga",
+                "alto",
+                "alta"
+              ]
+            },
+            {
+              "et": "lühike",
+              "en": "short",
+              "fr": "court",
+              "alt_fr": [
+                "courte",
+                "petit"
+              ],
+              "es": "corto",
+              "alt_es": [
+                "corta",
+                "bajo",
+                "baja"
+              ]
+            },
+            {
+              "et": "kallis",
+              "en": "expensive",
+              "alt_en": [
+                "dear"
+              ],
+              "fr": "cher",
+              "alt_fr": [
+                "chère"
+              ],
+              "es": "caro",
+              "alt_es": [
+                "cara"
+              ]
+            },
+            {
+              "et": "odav",
+              "en": "cheap",
+              "fr": "pas cher",
+              "alt_fr": [
+                "bon marché"
+              ],
+              "es": "barato",
+              "alt_es": [
+                "barata"
+              ]
+            },
+            {
+              "et": "liiga",
+              "en": "too",
+              "fr": "trop",
+              "es": "demasiado"
+            },
+            {
+              "et": "väga",
+              "en": "very",
+              "fr": "très",
+              "es": "muy"
+            },
+            {
+              "et": "halb",
+              "en": "bad",
+              "fr": "mauvais",
+              "alt_fr": [
+                "mauvaise"
+              ],
+              "es": "malo",
+              "alt_es": [
+                "mala"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Kleit on liiga kallis.",
+              "en": "The dress is too expensive.",
+              "fr": "La robe est trop chère.",
+              "es": "El vestido es demasiado caro."
+            },
+            {
+              "et": "Särk on odav.",
+              "en": "The shirt is cheap.",
+              "fr": "La chemise est pas chère.",
+              "alt_fr": [
+                "La chemise n'est pas chère.",
+                "La chemise est bon marché."
+              ],
+              "es": "La camisa es barata."
+            },
+            {
+              "et": "Kas see on suur või väike?",
+              "en": "Is this big or small?",
+              "alt_en": [
+                "Is it big or small?"
+              ],
+              "fr": "Est-ce grand ou petit ?",
+              "alt_fr": [
+                "C'est grand ou petit ?"
+              ],
+              "es": "¿Esto es grande o pequeño?",
+              "alt_es": [
+                "¿Es grande o pequeño?"
+              ]
+            },
+            {
+              "et": "Sall on väga pikk.",
+              "en": "The scarf is very long.",
+              "fr": "L'écharpe est très longue.",
+              "es": "La bufanda es muy larga."
+            },
+            {
+              "et": "See müts on halb.",
+              "en": "This hat is bad.",
+              "alt_en": [
+                "This cap is bad."
+              ],
+              "fr": "Ce bonnet est mauvais.",
+              "alt_fr": [
+                "Ce chapeau est mauvais."
+              ],
+              "es": "Este gorro es malo.",
+              "alt_es": [
+                "Este sombrero es malo."
+              ]
+            },
+            {
+              "et": "Jope on väga hea.",
+              "en": "The jacket is very good.",
+              "fr": "La veste est très bonne.",
+              "alt_fr": [
+                "La veste est très bien."
+              ],
+              "es": "La chaqueta es muy buena."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u9",
+      "title": "Linnas",
+      "level": "A1",
+      "subtitle": {
+        "en": "In town",
+        "fr": "En ville",
+        "es": "En la ciudad"
+      },
+      "tip": {
+        "en": "Movement \"into\" uses the illative: pood → poodi (to the shop), kool → kooli. \"To work\" is tööle (-le), home is koju, and \"by bus\" is bussiga (-ga = with).",
+        "fr": "Le mouvement « vers l'intérieur » prend l'illatif : pood → poodi (au magasin), kool → kooli. « Au travail » se dit tööle (-le), « à la maison » koju, et « en bus » bussiga (-ga = avec).",
+        "es": "El movimiento «hacia dentro» usa el ilativo: pood → poodi (a la tienda), kool → kooli. «Al trabajo» es tööle (-le), «a casa» es koju, y «en autobús» es bussiga (-ga = con)."
+      },
+      "lessons": [
+        {
+          "id": "u9l1",
+          "title": "Kus on pood?",
+          "words": [
+            {
+              "et": "linn",
+              "en": "city",
+              "alt_en": [
+                "town"
+              ],
+              "fr": "ville",
+              "es": "ciudad"
+            },
+            {
+              "et": "pood",
+              "en": "shop",
+              "alt_en": [
+                "store"
+              ],
+              "fr": "magasin",
+              "alt_fr": [
+                "boutique"
+              ],
+              "es": "tienda"
+            },
+            {
+              "et": "kool",
+              "en": "school",
+              "fr": "école",
+              "es": "escuela",
+              "alt_es": [
+                "colegio"
+              ]
+            },
+            {
+              "et": "haigla",
+              "en": "hospital",
+              "fr": "hôpital",
+              "es": "hospital"
+            },
+            {
+              "et": "bussipeatus",
+              "en": "bus stop",
+              "fr": "arrêt de bus",
+              "es": "parada de autobús",
+              "alt_es": [
+                "parada"
+              ]
+            },
+            {
+              "et": "jaam",
+              "en": "station",
+              "fr": "gare",
+              "alt_fr": [
+                "station"
+              ],
+              "es": "estación"
+            },
+            {
+              "et": "tänav",
+              "en": "street",
+              "fr": "rue",
+              "es": "calle"
+            },
+            {
+              "et": "pank",
+              "en": "bank",
+              "fr": "banque",
+              "es": "banco"
+            },
+            {
+              "et": "apteek",
+              "en": "pharmacy",
+              "alt_en": [
+                "chemist"
+              ],
+              "fr": "pharmacie",
+              "es": "farmacia"
+            },
+            {
+              "et": "linnas",
+              "en": "in the city",
+              "alt_en": [
+                "in town"
+              ],
+              "fr": "en ville",
+              "alt_fr": [
+                "dans la ville"
+              ],
+              "es": "en la ciudad"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Kus on pood?",
+              "en": "Where is the shop?",
+              "alt_en": [
+                "Where is the store?"
+              ],
+              "fr": "Où est le magasin ?",
+              "es": "¿Dónde está la tienda?"
+            },
+            {
+              "et": "Pood on seal.",
+              "en": "The shop is there.",
+              "alt_en": [
+                "The store is there."
+              ],
+              "fr": "Le magasin est là.",
+              "alt_fr": [
+                "Le magasin est là-bas."
+              ],
+              "es": "La tienda está allí.",
+              "alt_es": [
+                "La tienda está ahí."
+              ]
+            },
+            {
+              "et": "Kool on siin.",
+              "en": "The school is here.",
+              "fr": "L'école est ici.",
+              "es": "La escuela está aquí.",
+              "alt_es": [
+                "El colegio está aquí."
+              ]
+            },
+            {
+              "et": "Kus on bussipeatus?",
+              "en": "Where is the bus stop?",
+              "fr": "Où est l'arrêt de bus ?",
+              "es": "¿Dónde está la parada de autobús?",
+              "alt_es": [
+                "¿Dónde está la parada?"
+              ]
+            },
+            {
+              "et": "Haigla ja apteek on seal.",
+              "en": "The hospital and the pharmacy are there.",
+              "fr": "L'hôpital et la pharmacie sont là.",
+              "alt_fr": [
+                "L'hôpital et la pharmacie sont là-bas."
+              ],
+              "es": "El hospital y la farmacia están allí."
+            },
+            {
+              "et": "Tallinn on suur linn.",
+              "en": "Tallinn is a big city.",
+              "fr": "Tallinn est une grande ville.",
+              "es": "Tallin es una ciudad grande."
+            }
+          ]
+        },
+        {
+          "id": "u9l2",
+          "title": "Vasakule või paremale",
+          "words": [
+            {
+              "et": "vasakule",
+              "en": "to the left",
+              "alt_en": [
+                "left"
+              ],
+              "fr": "à gauche",
+              "es": "a la izquierda"
+            },
+            {
+              "et": "paremale",
+              "en": "to the right",
+              "alt_en": [
+                "right"
+              ],
+              "fr": "à droite",
+              "es": "a la derecha"
+            },
+            {
+              "et": "otse",
+              "en": "straight",
+              "alt_en": [
+                "straight ahead"
+              ],
+              "fr": "tout droit",
+              "es": "recto",
+              "alt_es": [
+                "todo recto"
+              ]
+            },
+            {
+              "et": "lähedal",
+              "en": "near",
+              "alt_en": [
+                "nearby",
+                "close"
+              ],
+              "fr": "près",
+              "alt_fr": [
+                "à côté",
+                "tout près"
+              ],
+              "es": "cerca"
+            },
+            {
+              "et": "kaugel",
+              "en": "far",
+              "alt_en": [
+                "far away"
+              ],
+              "fr": "loin",
+              "es": "lejos"
+            },
+            {
+              "et": "minge",
+              "en": "go (formal)",
+              "alt_en": [
+                "go"
+              ],
+              "fr": "allez",
+              "es": "vaya",
+              "alt_es": [
+                "vayan",
+                "ve"
+              ]
+            },
+            {
+              "et": "siis",
+              "en": "then",
+              "fr": "puis",
+              "alt_fr": [
+                "ensuite",
+                "alors"
+              ],
+              "es": "luego",
+              "alt_es": [
+                "entonces",
+                "después"
+              ]
+            },
+            {
+              "et": "vabandage",
+              "en": "excuse me (formal)",
+              "alt_en": [
+                "excuse me"
+              ],
+              "fr": "excusez-moi",
+              "alt_fr": [
+                "pardon"
+              ],
+              "es": "disculpe",
+              "alt_es": [
+                "perdone"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Vabandage, kus on jaam?",
+              "en": "Excuse me, where is the station?",
+              "fr": "Excusez-moi, où est la gare ?",
+              "es": "Disculpe, ¿dónde está la estación?",
+              "alt_es": [
+                "Perdone, ¿dónde está la estación?"
+              ]
+            },
+            {
+              "et": "Minge otse ja siis vasakule.",
+              "en": "Go straight and then to the left.",
+              "alt_en": [
+                "Go straight ahead and then left."
+              ],
+              "fr": "Allez tout droit, puis à gauche.",
+              "alt_fr": [
+                "Allez tout droit et puis à gauche.",
+                "Allez tout droit et ensuite à gauche."
+              ],
+              "es": "Vaya recto y luego a la izquierda.",
+              "alt_es": [
+                "Vaya todo recto y luego a la izquierda."
+              ]
+            },
+            {
+              "et": "Pood on lähedal.",
+              "en": "The shop is near.",
+              "alt_en": [
+                "The shop is nearby.",
+                "The shop is close."
+              ],
+              "fr": "Le magasin est près.",
+              "alt_fr": [
+                "Le magasin est tout près.",
+                "Le magasin est à côté."
+              ],
+              "es": "La tienda está cerca."
+            },
+            {
+              "et": "Haigla on kaugel.",
+              "en": "The hospital is far.",
+              "alt_en": [
+                "The hospital is far away."
+              ],
+              "fr": "L'hôpital est loin.",
+              "es": "El hospital está lejos."
+            },
+            {
+              "et": "Minge paremale.",
+              "en": "Go to the right.",
+              "alt_en": [
+                "Go right."
+              ],
+              "fr": "Allez à droite.",
+              "es": "Vaya a la derecha."
+            }
+          ]
+        },
+        {
+          "id": "u9l3",
+          "title": "Ma lähen poodi",
+          "words": [
+            {
+              "et": "lähen",
+              "en": "go (I)",
+              "alt_en": [
+                "I go",
+                "go"
+              ],
+              "fr": "vais (je)",
+              "alt_fr": [
+                "je vais",
+                "vais"
+              ],
+              "es": "voy"
+            },
+            {
+              "et": "lähed",
+              "en": "go (you)",
+              "alt_en": [
+                "you go",
+                "go"
+              ],
+              "fr": "vas (tu)",
+              "alt_fr": [
+                "tu vas",
+                "vas"
+              ],
+              "es": "vas"
+            },
+            {
+              "et": "läheb",
+              "en": "goes",
+              "alt_en": [
+                "he goes",
+                "she goes"
+              ],
+              "fr": "va (il, elle)",
+              "alt_fr": [
+                "il va",
+                "elle va",
+                "va"
+              ],
+              "es": "va"
+            },
+            {
+              "et": "poodi",
+              "en": "to the shop",
+              "alt_en": [
+                "to the store"
+              ],
+              "fr": "au magasin",
+              "es": "a la tienda"
+            },
+            {
+              "et": "kooli",
+              "en": "to school",
+              "fr": "à l'école",
+              "es": "a la escuela",
+              "alt_es": [
+                "al colegio"
+              ]
+            },
+            {
+              "et": "koju",
+              "en": "home (to home)",
+              "alt_en": [
+                "home"
+              ],
+              "fr": "à la maison",
+              "alt_fr": [
+                "chez moi"
+              ],
+              "es": "a casa"
+            },
+            {
+              "et": "tööle",
+              "en": "to work",
+              "fr": "au travail",
+              "es": "al trabajo"
+            },
+            {
+              "et": "töö",
+              "en": "work",
+              "alt_en": [
+                "job"
+              ],
+              "fr": "travail",
+              "es": "trabajo"
+            },
+            {
+              "et": "kuhu",
+              "en": "where to",
+              "alt_en": [
+                "where"
+              ],
+              "fr": "où (direction)",
+              "alt_fr": [
+                "où"
+              ],
+              "es": "adónde",
+              "alt_es": [
+                "a dónde"
+              ]
+            },
+            {
+              "et": "bussiga",
+              "en": "by bus",
+              "fr": "en bus",
+              "es": "en autobús",
+              "alt_es": [
+                "en bus"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Kuhu sa lähed?",
+              "en": "Where are you going?",
+              "alt_en": [
+                "Where do you go?"
+              ],
+              "fr": "Où vas-tu ?",
+              "alt_fr": [
+                "Tu vas où ?"
+              ],
+              "es": "¿Adónde vas?",
+              "alt_es": [
+                "¿A dónde vas?"
+              ]
+            },
+            {
+              "et": "Ma lähen poodi.",
+              "en": "I am going to the shop.",
+              "alt_en": [
+                "I go to the shop.",
+                "I'm going to the store."
+              ],
+              "fr": "Je vais au magasin.",
+              "es": "Voy a la tienda."
+            },
+            {
+              "et": "Ta läheb kooli.",
+              "en": "He goes to school.",
+              "alt_en": [
+                "She goes to school.",
+                "He is going to school.",
+                "She is going to school."
+              ],
+              "fr": "Il va à l'école.",
+              "alt_fr": [
+                "Elle va à l'école."
+              ],
+              "es": "Va a la escuela.",
+              "alt_es": [
+                "Él va a la escuela.",
+                "Ella va a la escuela.",
+                "Va al colegio."
+              ]
+            },
+            {
+              "et": "Ma lähen koju.",
+              "en": "I am going home.",
+              "alt_en": [
+                "I go home.",
+                "I'm going home."
+              ],
+              "fr": "Je vais à la maison.",
+              "alt_fr": [
+                "Je rentre à la maison.",
+                "Je vais chez moi."
+              ],
+              "es": "Voy a casa."
+            },
+            {
+              "et": "Ma lähen tööle bussiga.",
+              "en": "I go to work by bus.",
+              "alt_en": [
+                "I am going to work by bus."
+              ],
+              "fr": "Je vais au travail en bus.",
+              "es": "Voy al trabajo en autobús.",
+              "alt_es": [
+                "Voy al trabajo en bus."
+              ]
+            },
+            {
+              "et": "Töö on linnas.",
+              "en": "The work is in the city.",
+              "alt_en": [
+                "Work is in town.",
+                "The job is in the city."
+              ],
+              "fr": "Le travail est en ville.",
+              "es": "El trabajo está en la ciudad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "title": "Poes",
+      "level": "A1",
+      "subtitle": {
+        "en": "Shopping",
+        "fr": "Les courses",
+        "es": "De compras"
+      },
+      "tip": {
+        "en": "\"Ma tahaksin\" (I would like) is the polite way to ask for things. Food you buy or eat usually takes the partitive: leiba, piima, kala.",
+        "fr": "« Ma tahaksin » (je voudrais) est la façon polie de demander. Ce qu'on achète ou mange est généralement au partitif : leiba, piima, kala.",
+        "es": "«Ma tahaksin» (quisiera) es la forma educada de pedir. La comida que compras o comes suele ir en partitivo: leiba, piima, kala."
+      },
+      "lessons": [
+        {
+          "id": "u10l1",
+          "title": "Ma tahaksin",
+          "words": [
+            {
+              "et": "tahaksin",
+              "en": "I would like",
+              "alt_en": [
+                "would like"
+              ],
+              "fr": "je voudrais",
+              "alt_fr": [
+                "voudrais"
+              ],
+              "es": "quisiera",
+              "alt_es": [
+                "me gustaría",
+                "querría"
+              ]
+            },
+            {
+              "et": "ostan",
+              "en": "buy (I)",
+              "alt_en": [
+                "I buy",
+                "buy"
+              ],
+              "fr": "achète (je)",
+              "alt_fr": [
+                "j'achète",
+                "achète"
+              ],
+              "es": "compro"
+            },
+            {
+              "et": "ostad",
+              "en": "buy (you)",
+              "alt_en": [
+                "you buy",
+                "buy"
+              ],
+              "fr": "achètes (tu)",
+              "alt_fr": [
+                "tu achètes",
+                "achètes"
+              ],
+              "es": "compras"
+            },
+            {
+              "et": "raha",
+              "en": "money",
+              "fr": "argent",
+              "es": "dinero"
+            },
+            {
+              "et": "hind",
+              "en": "price",
+              "fr": "prix",
+              "es": "precio"
+            },
+            {
+              "et": "kilo",
+              "en": "kilo",
+              "alt_en": [
+                "kilogram"
+              ],
+              "fr": "kilo",
+              "es": "kilo"
+            },
+            {
+              "et": "liiter",
+              "en": "litre",
+              "alt_en": [
+                "liter"
+              ],
+              "fr": "litre",
+              "es": "litro"
+            },
+            {
+              "et": "pudel",
+              "en": "bottle",
+              "fr": "bouteille",
+              "es": "botella"
+            },
+            {
+              "et": "kott",
+              "en": "bag",
+              "fr": "sac",
+              "es": "bolsa"
+            },
+            {
+              "et": "piima",
+              "en": "milk (object)",
+              "alt_en": [
+                "milk"
+              ],
+              "fr": "du lait",
+              "es": "leche (objeto)",
+              "alt_es": [
+                "leche"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Ma tahaksin kohvi.",
+              "en": "I would like coffee.",
+              "alt_en": [
+                "I would like a coffee.",
+                "I'd like coffee."
+              ],
+              "fr": "Je voudrais du café.",
+              "alt_fr": [
+                "Je voudrais un café."
+              ],
+              "es": "Quisiera café.",
+              "alt_es": [
+                "Me gustaría un café.",
+                "Quisiera un café."
+              ]
+            },
+            {
+              "et": "Ma ostan leiba ja piima.",
+              "en": "I buy bread and milk.",
+              "alt_en": [
+                "I am buying bread and milk."
+              ],
+              "fr": "J'achète du pain et du lait.",
+              "es": "Compro pan y leche."
+            },
+            {
+              "et": "Kas sul on raha?",
+              "en": "Do you have money?",
+              "fr": "As-tu de l'argent ?",
+              "alt_fr": [
+                "Tu as de l'argent ?"
+              ],
+              "es": "¿Tienes dinero?"
+            },
+            {
+              "et": "Hind on hea.",
+              "en": "The price is good.",
+              "fr": "Le prix est bon.",
+              "es": "El precio es bueno.",
+              "alt_es": [
+                "El precio está bien."
+              ]
+            },
+            {
+              "et": "Üks pudel vett, palun.",
+              "en": "One bottle of water, please.",
+              "alt_en": [
+                "A bottle of water, please."
+              ],
+              "fr": "Une bouteille d'eau, s'il vous plaît.",
+              "es": "Una botella de agua, por favor."
+            },
+            {
+              "et": "Kott, palun.",
+              "en": "A bag, please.",
+              "fr": "Un sac, s'il vous plaît.",
+              "es": "Una bolsa, por favor."
+            }
+          ]
+        },
+        {
+          "id": "u10l2",
+          "title": "Toidupood",
+          "words": [
+            {
+              "et": "liha",
+              "en": "meat",
+              "fr": "viande",
+              "es": "carne"
+            },
+            {
+              "et": "kala",
+              "en": "fish",
+              "fr": "poisson",
+              "es": "pescado",
+              "alt_es": [
+                "pez"
+              ]
+            },
+            {
+              "et": "kana",
+              "en": "chicken",
+              "fr": "poulet",
+              "es": "pollo"
+            },
+            {
+              "et": "munad",
+              "en": "eggs",
+              "fr": "œufs",
+              "es": "huevos"
+            },
+            {
+              "et": "kartul",
+              "en": "potato",
+              "fr": "pomme de terre",
+              "alt_fr": [
+                "patate"
+              ],
+              "es": "patata",
+              "alt_es": [
+                "papa"
+              ]
+            },
+            {
+              "et": "kartulid",
+              "en": "potatoes",
+              "fr": "pommes de terre",
+              "alt_fr": [
+                "patates"
+              ],
+              "es": "patatas",
+              "alt_es": [
+                "papas"
+              ]
+            },
+            {
+              "et": "tomat",
+              "en": "tomato",
+              "fr": "tomate",
+              "es": "tomate"
+            },
+            {
+              "et": "banaan",
+              "en": "banana",
+              "fr": "banane",
+              "es": "plátano",
+              "alt_es": [
+                "banana"
+              ]
+            },
+            {
+              "et": "suhkur",
+              "en": "sugar",
+              "fr": "sucre",
+              "es": "azúcar"
+            },
+            {
+              "et": "sool",
+              "en": "salt",
+              "fr": "sel",
+              "es": "sal"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Ma tahaksin kala.",
+              "en": "I would like fish.",
+              "alt_en": [
+                "I'd like fish."
+              ],
+              "fr": "Je voudrais du poisson.",
+              "es": "Quisiera pescado.",
+              "alt_es": [
+                "Me gustaría pescado."
+              ]
+            },
+            {
+              "et": "Kana ja kartulid, palun.",
+              "en": "Chicken and potatoes, please.",
+              "fr": "Du poulet et des pommes de terre, s'il vous plaît.",
+              "alt_fr": [
+                "Poulet et pommes de terre, s'il vous plaît."
+              ],
+              "es": "Pollo y patatas, por favor.",
+              "alt_es": [
+                "Pollo y papas, por favor."
+              ]
+            },
+            {
+              "et": "Kus on munad?",
+              "en": "Where are the eggs?",
+              "fr": "Où sont les œufs ?",
+              "es": "¿Dónde están los huevos?"
+            },
+            {
+              "et": "Tomat on punane.",
+              "en": "The tomato is red.",
+              "fr": "La tomate est rouge.",
+              "es": "El tomate es rojo."
+            },
+            {
+              "et": "Banaan on kollane.",
+              "en": "The banana is yellow.",
+              "fr": "La banane est jaune.",
+              "es": "El plátano es amarillo.",
+              "alt_es": [
+                "La banana es amarilla."
+              ]
+            },
+            {
+              "et": "Sool ja suhkur on seal.",
+              "en": "The salt and the sugar are there.",
+              "alt_en": [
+                "Salt and sugar are there."
+              ],
+              "fr": "Le sel et le sucre sont là.",
+              "alt_fr": [
+                "Le sel et le sucre sont là-bas."
+              ],
+              "es": "La sal y el azúcar están allí."
+            },
+            {
+              "et": "Kartul on väike.",
+              "en": "The potato is small.",
+              "fr": "La pomme de terre est petite.",
+              "alt_fr": [
+                "La patate est petite."
+              ],
+              "es": "La patata es pequeña.",
+              "alt_es": [
+                "La papa es pequeña."
+              ]
+            },
+            {
+              "et": "Liha on kallis.",
+              "en": "Meat is expensive.",
+              "alt_en": [
+                "The meat is expensive."
+              ],
+              "fr": "La viande est chère.",
+              "es": "La carne es cara."
+            }
+          ]
+        },
+        {
+          "id": "u10l3",
+          "title": "Restoranis",
+          "words": [
+            {
+              "et": "restoran",
+              "en": "restaurant",
+              "fr": "restaurant",
+              "es": "restaurante"
+            },
+            {
+              "et": "menüü",
+              "en": "menu",
+              "fr": "menu",
+              "alt_fr": [
+                "carte"
+              ],
+              "es": "menú",
+              "alt_es": [
+                "carta"
+              ]
+            },
+            {
+              "et": "supp",
+              "en": "soup",
+              "fr": "soupe",
+              "es": "sopa"
+            },
+            {
+              "et": "salat",
+              "en": "salad",
+              "fr": "salade",
+              "es": "ensalada"
+            },
+            {
+              "et": "magustoit",
+              "en": "dessert",
+              "fr": "dessert",
+              "es": "postre"
+            },
+            {
+              "et": "klaas",
+              "en": "glass",
+              "fr": "verre",
+              "es": "vaso",
+              "alt_es": [
+                "copa"
+              ]
+            },
+            {
+              "et": "vein",
+              "en": "wine",
+              "fr": "vin",
+              "es": "vino"
+            },
+            {
+              "et": "õlu",
+              "en": "beer",
+              "fr": "bière",
+              "es": "cerveza"
+            },
+            {
+              "et": "kaardiga",
+              "en": "by card",
+              "alt_en": [
+                "with a card"
+              ],
+              "fr": "par carte",
+              "alt_fr": [
+                "en carte"
+              ],
+              "es": "con tarjeta"
+            },
+            {
+              "et": "sularahas",
+              "en": "in cash",
+              "fr": "en espèces",
+              "alt_fr": [
+                "en liquide"
+              ],
+              "es": "en efectivo"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Menüü, palun.",
+              "en": "The menu, please.",
+              "fr": "Le menu, s'il vous plaît.",
+              "alt_fr": [
+                "La carte, s'il vous plaît."
+              ],
+              "es": "El menú, por favor.",
+              "alt_es": [
+                "La carta, por favor."
+              ]
+            },
+            {
+              "et": "Üks supp ja üks salat, palun.",
+              "en": "One soup and one salad, please.",
+              "fr": "Une soupe et une salade, s'il vous plaît.",
+              "es": "Una sopa y una ensalada, por favor."
+            },
+            {
+              "et": "Klaas vett, palun.",
+              "en": "A glass of water, please.",
+              "fr": "Un verre d'eau, s'il vous plaît.",
+              "es": "Un vaso de agua, por favor."
+            },
+            {
+              "et": "Kas kaardiga või sularahas?",
+              "en": "By card or in cash?",
+              "fr": "Par carte ou en espèces ?",
+              "alt_fr": [
+                "Par carte ou en liquide ?"
+              ],
+              "es": "¿Con tarjeta o en efectivo?"
+            },
+            {
+              "et": "Magustoit on väga maitsev.",
+              "en": "The dessert is very tasty.",
+              "alt_en": [
+                "The dessert is delicious."
+              ],
+              "fr": "Le dessert est très bon.",
+              "alt_fr": [
+                "Le dessert est délicieux."
+              ],
+              "es": "El postre está muy rico.",
+              "alt_es": [
+                "El postre es muy sabroso.",
+                "El postre está delicioso."
+              ]
+            },
+            {
+              "et": "Üks õlu, palun.",
+              "en": "One beer, please.",
+              "alt_en": [
+                "A beer, please."
+              ],
+              "fr": "Une bière, s'il vous plaît.",
+              "es": "Una cerveza, por favor."
+            },
+            {
+              "et": "Restoran on kallis.",
+              "en": "The restaurant is expensive.",
+              "fr": "Le restaurant est cher.",
+              "es": "El restaurante es caro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "title": "Igapäevaelu",
+      "level": "A1",
+      "subtitle": {
+        "en": "Daily life",
+        "fr": "La vie quotidienne",
+        "es": "La vida diaria"
+      },
+      "tip": {
+        "en": "Present tense endings: ma räägi-n, sa räägi-d, ta räägi-b, me räägi-me, te räägi-te, nad räägi-vad. Short pronouns (ma, sa, ta, me, te, nad) are the normal spoken forms.",
+        "fr": "Terminaisons du présent : ma räägi-n, sa räägi-d, ta räägi-b, me räägi-me, te räägi-te, nad räägi-vad. Les pronoms courts (ma, sa, ta, me, te, nad) sont les formes courantes à l'oral.",
+        "es": "Terminaciones del presente: ma räägi-n, sa räägi-d, ta räägi-b, me räägi-me, te räägi-te, nad räägi-vad. Los pronombres cortos (ma, sa, ta, me, te, nad) son las formas habladas normales."
+      },
+      "lessons": [
+        {
+          "id": "u11l1",
+          "title": "Hommikul",
+          "words": [
+            {
+              "et": "ärkan",
+              "en": "wake up (I)",
+              "alt_en": [
+                "I wake up",
+                "wake up"
+              ],
+              "fr": "me réveille (je)",
+              "alt_fr": [
+                "je me réveille",
+                "me réveille"
+              ],
+              "es": "me despierto",
+              "alt_es": [
+                "despierto"
+              ]
+            },
+            {
+              "et": "hommikusöök",
+              "en": "breakfast",
+              "fr": "petit-déjeuner",
+              "alt_fr": [
+                "petit déjeuner"
+              ],
+              "es": "desayuno"
+            },
+            {
+              "et": "töötan",
+              "en": "work (I)",
+              "alt_en": [
+                "I work",
+                "work"
+              ],
+              "fr": "travaille (je)",
+              "alt_fr": [
+                "je travaille",
+                "travaille"
+              ],
+              "es": "trabajo"
+            },
+            {
+              "et": "töötad",
+              "en": "work (you)",
+              "alt_en": [
+                "you work",
+                "work"
+              ],
+              "fr": "travailles (tu)",
+              "alt_fr": [
+                "tu travailles",
+                "travailles"
+              ],
+              "es": "trabajas"
+            },
+            {
+              "et": "töötab",
+              "en": "works",
+              "alt_en": [
+                "he works",
+                "she works"
+              ],
+              "fr": "travaille (il, elle)",
+              "alt_fr": [
+                "il travaille",
+                "elle travaille",
+                "travaille"
+              ],
+              "es": "trabaja"
+            },
+            {
+              "et": "õpin",
+              "en": "study (I)",
+              "alt_en": [
+                "I study",
+                "I learn",
+                "study"
+              ],
+              "fr": "étudie (je)",
+              "alt_fr": [
+                "j'étudie",
+                "apprends (je)",
+                "j'apprends",
+                "étudie"
+              ],
+              "es": "estudio",
+              "alt_es": [
+                "aprendo"
+              ]
+            },
+            {
+              "et": "õpid",
+              "en": "study (you)",
+              "alt_en": [
+                "you study",
+                "you learn",
+                "study"
+              ],
+              "fr": "étudies (tu)",
+              "alt_fr": [
+                "tu étudies",
+                "apprends (tu)",
+                "tu apprends",
+                "étudies"
+              ],
+              "es": "estudias",
+              "alt_es": [
+                "aprendes"
+              ]
+            },
+            {
+              "et": "iga päev",
+              "en": "every day",
+              "fr": "chaque jour",
+              "alt_fr": [
+                "tous les jours"
+              ],
+              "es": "cada día",
+              "alt_es": [
+                "todos los días"
+              ]
+            },
+            {
+              "et": "tavaliselt",
+              "en": "usually",
+              "fr": "d'habitude",
+              "alt_fr": [
+                "habituellement",
+                "généralement"
+              ],
+              "es": "normalmente",
+              "alt_es": [
+                "generalmente",
+                "habitualmente"
+              ]
+            },
+            {
+              "et": "eesti keelt",
+              "en": "Estonian (language, object)",
+              "alt_en": [
+                "Estonian"
+              ],
+              "fr": "l'estonien",
+              "alt_fr": [
+                "estonien"
+              ],
+              "es": "estonio"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Ma ärkan kell seitse.",
+              "en": "I wake up at seven o'clock.",
+              "alt_en": [
+                "I wake up at seven."
+              ],
+              "fr": "Je me réveille à sept heures.",
+              "es": "Me despierto a las siete."
+            },
+            {
+              "et": "Hommikusöök on kell kaheksa.",
+              "en": "Breakfast is at eight o'clock.",
+              "alt_en": [
+                "Breakfast is at eight."
+              ],
+              "fr": "Le petit-déjeuner est à huit heures.",
+              "alt_fr": [
+                "Le petit déjeuner est à huit heures."
+              ],
+              "es": "El desayuno es a las ocho."
+            },
+            {
+              "et": "Ma töötan Tallinnas.",
+              "en": "I work in Tallinn.",
+              "fr": "Je travaille à Tallinn.",
+              "es": "Trabajo en Tallin."
+            },
+            {
+              "et": "Kas sa õpid eesti keelt?",
+              "en": "Do you study Estonian?",
+              "alt_en": [
+                "Are you learning Estonian?",
+                "Do you learn Estonian?"
+              ],
+              "fr": "Est-ce que tu étudies l'estonien ?",
+              "alt_fr": [
+                "Tu étudies l'estonien ?",
+                "Est-ce que tu apprends l'estonien ?",
+                "Tu apprends l'estonien ?"
+              ],
+              "es": "¿Estudias estonio?",
+              "alt_es": [
+                "¿Aprendes estonio?"
+              ]
+            },
+            {
+              "et": "Ma õpin iga päev.",
+              "en": "I study every day.",
+              "alt_en": [
+                "I learn every day."
+              ],
+              "fr": "J'étudie chaque jour.",
+              "alt_fr": [
+                "J'étudie tous les jours."
+              ],
+              "es": "Estudio cada día.",
+              "alt_es": [
+                "Estudio todos los días."
+              ]
+            },
+            {
+              "et": "Tavaliselt ma töötan kodus.",
+              "en": "Usually I work at home.",
+              "alt_en": [
+                "I usually work at home.",
+                "I usually work from home."
+              ],
+              "fr": "D'habitude, je travaille à la maison.",
+              "alt_fr": [
+                "D'habitude je travaille à la maison.",
+                "Habituellement je travaille à la maison."
+              ],
+              "es": "Normalmente trabajo en casa.",
+              "alt_es": [
+                "Normalmente yo trabajo en casa."
+              ]
+            },
+            {
+              "et": "Ta töötab kodus.",
+              "en": "He works at home.",
+              "alt_en": [
+                "She works at home.",
+                "He works from home.",
+                "She works from home."
+              ],
+              "fr": "Il travaille à la maison.",
+              "alt_fr": [
+                "Elle travaille à la maison."
+              ],
+              "es": "Trabaja en casa.",
+              "alt_es": [
+                "Él trabaja en casa.",
+                "Ella trabaja en casa."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u11l2",
+          "title": "Me räägime",
+          "words": [
+            {
+              "et": "me",
+              "en": "we",
+              "fr": "nous",
+              "alt_fr": [
+                "on"
+              ],
+              "es": "nosotros",
+              "alt_es": [
+                "nosotras"
+              ]
+            },
+            {
+              "et": "te",
+              "en": "you (plural, formal)",
+              "alt_en": [
+                "you"
+              ],
+              "fr": "vous",
+              "es": "vosotros",
+              "alt_es": [
+                "ustedes",
+                "vosotras"
+              ]
+            },
+            {
+              "et": "nad",
+              "en": "they",
+              "fr": "ils",
+              "alt_fr": [
+                "elles"
+              ],
+              "es": "ellos",
+              "alt_es": [
+                "ellas"
+              ]
+            },
+            {
+              "et": "räägin",
+              "en": "speak (I)",
+              "alt_en": [
+                "I speak",
+                "speak"
+              ],
+              "fr": "parle (je)",
+              "alt_fr": [
+                "je parle",
+                "parle"
+              ],
+              "es": "hablo"
+            },
+            {
+              "et": "räägid",
+              "en": "speak (you)",
+              "alt_en": [
+                "you speak",
+                "speak"
+              ],
+              "fr": "parles (tu)",
+              "alt_fr": [
+                "tu parles",
+                "parles"
+              ],
+              "es": "hablas"
+            },
+            {
+              "et": "räägib",
+              "en": "speaks",
+              "alt_en": [
+                "he speaks",
+                "she speaks"
+              ],
+              "fr": "parle (il, elle)",
+              "alt_fr": [
+                "il parle",
+                "elle parle",
+                "parle"
+              ],
+              "es": "habla"
+            },
+            {
+              "et": "räägime",
+              "en": "speak (we)",
+              "alt_en": [
+                "we speak",
+                "speak"
+              ],
+              "fr": "parlons (nous)",
+              "alt_fr": [
+                "nous parlons",
+                "parlons"
+              ],
+              "es": "hablamos"
+            },
+            {
+              "et": "räägite",
+              "en": "speak (you plural)",
+              "alt_en": [
+                "you speak",
+                "speak"
+              ],
+              "fr": "parlez (vous)",
+              "alt_fr": [
+                "vous parlez",
+                "parlez"
+              ],
+              "es": "habláis",
+              "alt_es": [
+                "hablan"
+              ]
+            },
+            {
+              "et": "räägivad",
+              "en": "speak (they)",
+              "alt_en": [
+                "they speak",
+                "speak"
+              ],
+              "fr": "parlent (ils, elles)",
+              "alt_fr": [
+                "ils parlent",
+                "elles parlent",
+                "parlent"
+              ],
+              "es": "hablan"
+            },
+            {
+              "et": "inglise keelt",
+              "en": "English (language, object)",
+              "alt_en": [
+                "English"
+              ],
+              "fr": "l'anglais",
+              "alt_fr": [
+                "anglais"
+              ],
+              "es": "inglés"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Ma räägin inglise keelt.",
+              "en": "I speak English.",
+              "fr": "Je parle anglais.",
+              "es": "Hablo inglés.",
+              "alt_es": [
+                "Yo hablo inglés."
+              ]
+            },
+            {
+              "et": "Kas sa räägid eesti keelt?",
+              "en": "Do you speak Estonian?",
+              "fr": "Est-ce que tu parles estonien ?",
+              "alt_fr": [
+                "Tu parles estonien ?",
+                "Parles-tu estonien ?"
+              ],
+              "es": "¿Hablas estonio?"
+            },
+            {
+              "et": "Ta räägib hästi.",
+              "en": "He speaks well.",
+              "alt_en": [
+                "She speaks well."
+              ],
+              "fr": "Il parle bien.",
+              "alt_fr": [
+                "Elle parle bien."
+              ],
+              "es": "Habla bien.",
+              "alt_es": [
+                "Él habla bien.",
+                "Ella habla bien."
+              ]
+            },
+            {
+              "et": "Me räägime eesti keelt.",
+              "en": "We speak Estonian.",
+              "fr": "Nous parlons estonien.",
+              "es": "Hablamos estonio.",
+              "alt_es": [
+                "Nosotros hablamos estonio."
+              ]
+            },
+            {
+              "et": "Kas te räägite inglise keelt?",
+              "en": "Do you speak English?",
+              "fr": "Est-ce que vous parlez anglais ?",
+              "alt_fr": [
+                "Vous parlez anglais ?",
+                "Parlez-vous anglais ?"
+              ],
+              "es": "¿Habláis inglés?",
+              "alt_es": [
+                "¿Hablan inglés?",
+                "¿Habla usted inglés?"
+              ]
+            },
+            {
+              "et": "Nad räägivad palju.",
+              "en": "They speak a lot.",
+              "alt_en": [
+                "They talk a lot."
+              ],
+              "fr": "Ils parlent beaucoup.",
+              "alt_fr": [
+                "Elles parlent beaucoup."
+              ],
+              "es": "Hablan mucho.",
+              "alt_es": [
+                "Ellos hablan mucho.",
+                "Ellas hablan mucho."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u11l3",
+          "title": "Õhtul",
+          "words": [
+            {
+              "et": "tulen",
+              "en": "come (I)",
+              "alt_en": [
+                "I come",
+                "come"
+              ],
+              "fr": "viens (je)",
+              "alt_fr": [
+                "je viens",
+                "viens"
+              ],
+              "es": "vengo"
+            },
+            {
+              "et": "teen",
+              "en": "do (I)",
+              "alt_en": [
+                "I do",
+                "I make",
+                "make"
+              ],
+              "fr": "fais (je)",
+              "alt_fr": [
+                "je fais",
+                "fais"
+              ],
+              "es": "hago"
+            },
+            {
+              "et": "teen süüa",
+              "en": "I cook",
+              "alt_en": [
+                "cook (I)",
+                "I make food"
+              ],
+              "fr": "je fais à manger",
+              "alt_fr": [
+                "je cuisine",
+                "fais à manger"
+              ],
+              "es": "cocino",
+              "alt_es": [
+                "preparo la comida"
+              ]
+            },
+            {
+              "et": "vaatan",
+              "en": "watch (I)",
+              "alt_en": [
+                "I watch",
+                "I look",
+                "watch"
+              ],
+              "fr": "regarde (je)",
+              "alt_fr": [
+                "je regarde",
+                "regarde"
+              ],
+              "es": "veo",
+              "alt_es": [
+                "miro"
+              ]
+            },
+            {
+              "et": "telerit",
+              "en": "TV (object)",
+              "alt_en": [
+                "TV",
+                "television"
+              ],
+              "fr": "la télé",
+              "alt_fr": [
+                "la télévision"
+              ],
+              "es": "la tele",
+              "alt_es": [
+                "la televisión"
+              ]
+            },
+            {
+              "et": "loen",
+              "en": "read (I)",
+              "alt_en": [
+                "I read",
+                "read"
+              ],
+              "fr": "lis (je)",
+              "alt_fr": [
+                "je lis",
+                "lis"
+              ],
+              "es": "leo"
+            },
+            {
+              "et": "raamatut",
+              "en": "book (object)",
+              "alt_en": [
+                "a book",
+                "book"
+              ],
+              "fr": "un livre",
+              "alt_fr": [
+                "livre"
+              ],
+              "es": "un libro",
+              "alt_es": [
+                "libro"
+              ]
+            },
+            {
+              "et": "magan",
+              "en": "sleep (I)",
+              "alt_en": [
+                "I sleep",
+                "sleep"
+              ],
+              "fr": "dors (je)",
+              "alt_fr": [
+                "je dors",
+                "dors"
+              ],
+              "es": "duermo"
+            },
+            {
+              "et": "puhkan",
+              "en": "rest (I)",
+              "alt_en": [
+                "I rest",
+                "rest"
+              ],
+              "fr": "me repose (je)",
+              "alt_fr": [
+                "je me repose",
+                "me repose"
+              ],
+              "es": "descanso"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Õhtul ma tulen koju.",
+              "en": "In the evening I come home.",
+              "alt_en": [
+                "I come home in the evening."
+              ],
+              "fr": "Le soir, je rentre à la maison.",
+              "alt_fr": [
+                "Le soir je rentre à la maison.",
+                "Le soir je viens à la maison."
+              ],
+              "es": "Por la tarde vengo a casa.",
+              "alt_es": [
+                "Por la noche vengo a casa."
+              ]
+            },
+            {
+              "et": "Ma teen süüa.",
+              "en": "I cook.",
+              "alt_en": [
+                "I am cooking.",
+                "I make food."
+              ],
+              "fr": "Je fais à manger.",
+              "alt_fr": [
+                "Je cuisine."
+              ],
+              "es": "Cocino.",
+              "alt_es": [
+                "Preparo la comida.",
+                "Yo cocino."
+              ]
+            },
+            {
+              "et": "Ma vaatan telerit.",
+              "en": "I watch TV.",
+              "alt_en": [
+                "I am watching TV.",
+                "I watch television."
+              ],
+              "fr": "Je regarde la télé.",
+              "alt_fr": [
+                "Je regarde la télévision."
+              ],
+              "es": "Veo la tele.",
+              "alt_es": [
+                "Veo la televisión.",
+                "Miro la tele."
+              ]
+            },
+            {
+              "et": "Ma loen raamatut.",
+              "en": "I read a book.",
+              "alt_en": [
+                "I am reading a book."
+              ],
+              "fr": "Je lis un livre.",
+              "es": "Leo un libro.",
+              "alt_es": [
+                "Estoy leyendo un libro."
+              ]
+            },
+            {
+              "et": "Kell kümme ma magan.",
+              "en": "At ten o'clock I sleep.",
+              "alt_en": [
+                "At ten I sleep.",
+                "I sleep at ten."
+              ],
+              "fr": "À dix heures, je dors.",
+              "alt_fr": [
+                "À dix heures je dors."
+              ],
+              "es": "A las diez duermo.",
+              "alt_es": [
+                "A las diez yo duermo."
+              ]
+            },
+            {
+              "et": "Täna õhtul ma puhkan.",
+              "en": "This evening I rest.",
+              "alt_en": [
+                "Tonight I rest.",
+                "This evening I'm resting."
+              ],
+              "fr": "Ce soir, je me repose.",
+              "alt_fr": [
+                "Ce soir je me repose."
+              ],
+              "es": "Esta noche descanso.",
+              "alt_es": [
+                "Esta tarde descanso."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "title": "Vaba aeg",
+      "level": "A1",
+      "subtitle": {
+        "en": "Free time",
+        "fr": "Le temps libre",
+        "es": "Tiempo libre"
+      },
+      "tip": {
+        "en": "To like something, the liker takes -le: mulle meeldib (to-me pleases), sulle meeldib, talle meeldib. What you like stays in the nominative, or is a verb in the -da form: mulle meeldib lugeda.",
+        "fr": "Pour aimer quelque chose, celui qui aime prend -le : mulle meeldib (à-moi plaît), sulle meeldib, talle meeldib. Ce qu'on aime reste au nominatif, ou est un verbe en -da : mulle meeldib lugeda.",
+        "es": "Para expresar gusto, quien gusta lleva -le: mulle meeldib (a-mí gusta), sulle meeldib, talle meeldib. Lo que gusta queda en nominativo, o es un verbo en forma -da: mulle meeldib lugeda."
+      },
+      "lessons": [
+        {
+          "id": "u12l1",
+          "title": "Mulle meeldib",
+          "words": [
+            {
+              "et": "mulle meeldib",
+              "en": "I like",
+              "fr": "j'aime",
+              "es": "me gusta"
+            },
+            {
+              "et": "sulle meeldib",
+              "en": "you like",
+              "fr": "tu aimes",
+              "es": "te gusta"
+            },
+            {
+              "et": "talle meeldib",
+              "en": "he likes",
+              "alt_en": [
+                "she likes"
+              ],
+              "fr": "il aime",
+              "alt_fr": [
+                "elle aime"
+              ],
+              "es": "le gusta"
+            },
+            {
+              "et": "ei meeldi",
+              "en": "don't like",
+              "alt_en": [
+                "do not like",
+                "doesn't like"
+              ],
+              "fr": "n'aime pas",
+              "es": "no gusta",
+              "alt_es": [
+                "no me gusta"
+              ]
+            },
+            {
+              "et": "muusika",
+              "en": "music",
+              "fr": "musique",
+              "es": "música"
+            },
+            {
+              "et": "sport",
+              "en": "sport",
+              "alt_en": [
+                "sports"
+              ],
+              "fr": "sport",
+              "es": "deporte"
+            },
+            {
+              "et": "jalgpall",
+              "en": "football",
+              "alt_en": [
+                "soccer"
+              ],
+              "fr": "football",
+              "alt_fr": [
+                "foot"
+              ],
+              "es": "fútbol"
+            },
+            {
+              "et": "kino",
+              "en": "cinema",
+              "alt_en": [
+                "the movies"
+              ],
+              "fr": "cinéma",
+              "alt_fr": [
+                "ciné"
+              ],
+              "es": "cine"
+            },
+            {
+              "et": "film",
+              "en": "film",
+              "alt_en": [
+                "movie"
+              ],
+              "fr": "film",
+              "es": "película",
+              "alt_es": [
+                "filme"
+              ]
+            },
+            {
+              "et": "reisimine",
+              "en": "travelling",
+              "alt_en": [
+                "traveling",
+                "travel"
+              ],
+              "fr": "voyager",
+              "alt_fr": [
+                "les voyages"
+              ],
+              "es": "viajar",
+              "alt_es": [
+                "los viajes"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Mulle meeldib muusika.",
+              "en": "I like music.",
+              "fr": "J'aime la musique.",
+              "es": "Me gusta la música."
+            },
+            {
+              "et": "Kas sulle meeldib sport?",
+              "en": "Do you like sport?",
+              "alt_en": [
+                "Do you like sports?"
+              ],
+              "fr": "Est-ce que tu aimes le sport ?",
+              "alt_fr": [
+                "Tu aimes le sport ?",
+                "Aimes-tu le sport ?"
+              ],
+              "es": "¿Te gusta el deporte?"
+            },
+            {
+              "et": "Talle meeldib jalgpall.",
+              "en": "He likes football.",
+              "alt_en": [
+                "She likes football.",
+                "He likes soccer."
+              ],
+              "fr": "Il aime le football.",
+              "alt_fr": [
+                "Elle aime le football.",
+                "Il aime le foot."
+              ],
+              "es": "Le gusta el fútbol.",
+              "alt_es": [
+                "A él le gusta el fútbol.",
+                "A ella le gusta el fútbol."
+              ]
+            },
+            {
+              "et": "Mulle meeldib kino.",
+              "en": "I like the cinema.",
+              "alt_en": [
+                "I like cinema.",
+                "I like the movies."
+              ],
+              "fr": "J'aime le cinéma.",
+              "es": "Me gusta el cine."
+            },
+            {
+              "et": "Mulle ei meeldi see film.",
+              "en": "I don't like this film.",
+              "alt_en": [
+                "I do not like this film.",
+                "I don't like this movie."
+              ],
+              "fr": "Je n'aime pas ce film.",
+              "es": "No me gusta esta película.",
+              "alt_es": [
+                "No me gusta este filme."
+              ]
+            },
+            {
+              "et": "Mulle meeldib reisimine.",
+              "en": "I like travelling.",
+              "alt_en": [
+                "I like traveling.",
+                "I like travel."
+              ],
+              "fr": "J'aime voyager.",
+              "alt_fr": [
+                "J'aime les voyages."
+              ],
+              "es": "Me gusta viajar.",
+              "alt_es": [
+                "Me gustan los viajes."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u12l2",
+          "title": "Hobid",
+          "words": [
+            {
+              "et": "lugeda",
+              "en": "to read",
+              "fr": "lire",
+              "es": "leer"
+            },
+            {
+              "et": "ujuda",
+              "en": "to swim",
+              "fr": "nager",
+              "es": "nadar"
+            },
+            {
+              "et": "joosta",
+              "en": "to run",
+              "fr": "courir",
+              "es": "correr"
+            },
+            {
+              "et": "mängida",
+              "en": "to play",
+              "fr": "jouer",
+              "es": "jugar",
+              "alt_es": [
+                "tocar"
+              ]
+            },
+            {
+              "et": "laulda",
+              "en": "to sing",
+              "fr": "chanter",
+              "es": "cantar"
+            },
+            {
+              "et": "tantsida",
+              "en": "to dance",
+              "fr": "danser",
+              "es": "bailar"
+            },
+            {
+              "et": "kokata",
+              "en": "to cook",
+              "fr": "cuisiner",
+              "es": "cocinar"
+            },
+            {
+              "et": "kitarri",
+              "en": "guitar (object)",
+              "alt_en": [
+                "guitar"
+              ],
+              "fr": "de la guitare",
+              "alt_fr": [
+                "guitare"
+              ],
+              "es": "la guitarra",
+              "alt_es": [
+                "guitarra"
+              ]
+            },
+            {
+              "et": "hobi",
+              "en": "hobby",
+              "fr": "passe-temps",
+              "alt_fr": [
+                "hobby",
+                "loisir"
+              ],
+              "es": "pasatiempo",
+              "alt_es": [
+                "hobby",
+                "afición"
+              ]
+            },
+            {
+              "et": "vaba aeg",
+              "en": "free time",
+              "fr": "temps libre",
+              "es": "tiempo libre"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Mulle meeldib lugeda.",
+              "en": "I like to read.",
+              "alt_en": [
+                "I like reading."
+              ],
+              "fr": "J'aime lire.",
+              "es": "Me gusta leer."
+            },
+            {
+              "et": "Talle meeldib ujuda.",
+              "en": "He likes to swim.",
+              "alt_en": [
+                "She likes to swim.",
+                "He likes swimming.",
+                "She likes swimming."
+              ],
+              "fr": "Il aime nager.",
+              "alt_fr": [
+                "Elle aime nager."
+              ],
+              "es": "Le gusta nadar.",
+              "alt_es": [
+                "A él le gusta nadar.",
+                "A ella le gusta nadar."
+              ]
+            },
+            {
+              "et": "Kas sulle meeldib joosta?",
+              "en": "Do you like to run?",
+              "alt_en": [
+                "Do you like running?"
+              ],
+              "fr": "Est-ce que tu aimes courir ?",
+              "alt_fr": [
+                "Tu aimes courir ?",
+                "Aimes-tu courir ?"
+              ],
+              "es": "¿Te gusta correr?"
+            },
+            {
+              "et": "Mulle meeldib kitarri mängida.",
+              "en": "I like to play the guitar.",
+              "alt_en": [
+                "I like playing the guitar.",
+                "I like to play guitar."
+              ],
+              "fr": "J'aime jouer de la guitare.",
+              "es": "Me gusta tocar la guitarra."
+            },
+            {
+              "et": "Minu hobi on muusika.",
+              "en": "My hobby is music.",
+              "fr": "Mon passe-temps est la musique.",
+              "alt_fr": [
+                "Mon hobby est la musique.",
+                "Mon loisir est la musique."
+              ],
+              "es": "Mi pasatiempo es la música.",
+              "alt_es": [
+                "Mi hobby es la música.",
+                "Mi afición es la música."
+              ]
+            },
+            {
+              "et": "Vaba aeg on hea.",
+              "en": "Free time is good.",
+              "fr": "Le temps libre, c'est bien.",
+              "alt_fr": [
+                "Le temps libre est bien.",
+                "Le temps libre est bon."
+              ],
+              "es": "El tiempo libre es bueno."
+            },
+            {
+              "et": "Mulle meeldib laulda ja tantsida.",
+              "en": "I like to sing and dance.",
+              "alt_en": [
+                "I like singing and dancing.",
+                "I like to sing and to dance."
+              ],
+              "fr": "J'aime chanter et danser.",
+              "es": "Me gusta cantar y bailar."
+            }
+          ]
+        },
+        {
+          "id": "u12l3",
+          "title": "Nädalavahetus",
+          "words": [
+            {
+              "et": "nädalavahetusel",
+              "en": "at the weekend",
+              "alt_en": [
+                "on the weekend",
+                "on weekends"
+              ],
+              "fr": "le week-end",
+              "alt_fr": [
+                "le weekend",
+                "en fin de semaine"
+              ],
+              "es": "el fin de semana",
+              "alt_es": [
+                "los fines de semana"
+              ]
+            },
+            {
+              "et": "käin",
+              "en": "go (I, regularly)",
+              "alt_en": [
+                "I go",
+                "go"
+              ],
+              "fr": "vais (je, régulièrement)",
+              "alt_fr": [
+                "je vais",
+                "vais"
+              ],
+              "es": "voy"
+            },
+            {
+              "et": "käid",
+              "en": "go (you, regularly)",
+              "alt_en": [
+                "you go",
+                "go"
+              ],
+              "fr": "vas (tu, régulièrement)",
+              "alt_fr": [
+                "tu vas",
+                "vas"
+              ],
+              "es": "vas"
+            },
+            {
+              "et": "käime",
+              "en": "go (we, regularly)",
+              "alt_en": [
+                "we go",
+                "go"
+              ],
+              "fr": "allons (nous)",
+              "alt_fr": [
+                "nous allons",
+                "allons"
+              ],
+              "es": "vamos"
+            },
+            {
+              "et": "kinos",
+              "en": "at the cinema",
+              "alt_en": [
+                "to the cinema",
+                "at the movies"
+              ],
+              "fr": "au cinéma",
+              "alt_fr": [
+                "au ciné"
+              ],
+              "es": "al cine",
+              "alt_es": [
+                "en el cine"
+              ]
+            },
+            {
+              "et": "rannas",
+              "en": "at the beach",
+              "alt_en": [
+                "on the beach",
+                "to the beach"
+              ],
+              "fr": "à la plage",
+              "es": "a la playa",
+              "alt_es": [
+                "en la playa"
+              ]
+            },
+            {
+              "et": "rand",
+              "en": "beach",
+              "fr": "plage",
+              "es": "playa"
+            },
+            {
+              "et": "metsas",
+              "en": "in the forest",
+              "alt_en": [
+                "to the forest",
+                "in the woods"
+              ],
+              "fr": "dans la forêt",
+              "alt_fr": [
+                "en forêt",
+                "dans les bois"
+              ],
+              "es": "al bosque",
+              "alt_es": [
+                "en el bosque"
+              ]
+            },
+            {
+              "et": "jalutan",
+              "en": "walk (I)",
+              "alt_en": [
+                "I walk",
+                "I go for a walk",
+                "walk"
+              ],
+              "fr": "me promène (je)",
+              "alt_fr": [
+                "je me promène",
+                "me promène"
+              ],
+              "es": "paseo",
+              "alt_es": [
+                "camino"
+              ]
+            },
+            {
+              "et": "sõpradega",
+              "en": "with friends",
+              "fr": "avec des amis",
+              "alt_fr": [
+                "avec mes amis"
+              ],
+              "es": "con amigos",
+              "alt_es": [
+                "con mis amigos"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Nädalavahetusel ma käin kinos.",
+              "en": "At the weekend I go to the cinema.",
+              "alt_en": [
+                "On the weekend I go to the cinema.",
+                "On weekends I go to the movies."
+              ],
+              "fr": "Le week-end, je vais au cinéma.",
+              "alt_fr": [
+                "Le week-end je vais au cinéma.",
+                "Le weekend je vais au cinéma."
+              ],
+              "es": "El fin de semana voy al cine.",
+              "alt_es": [
+                "Los fines de semana voy al cine."
+              ]
+            },
+            {
+              "et": "Me käime rannas.",
+              "en": "We go to the beach.",
+              "fr": "Nous allons à la plage.",
+              "es": "Vamos a la playa.",
+              "alt_es": [
+                "Nosotros vamos a la playa."
+              ]
+            },
+            {
+              "et": "Kas sa käid metsas?",
+              "en": "Do you go to the forest?",
+              "alt_en": [
+                "Do you go in the forest?",
+                "Do you go to the woods?"
+              ],
+              "fr": "Est-ce que tu vas dans la forêt ?",
+              "alt_fr": [
+                "Tu vas dans la forêt ?",
+                "Vas-tu en forêt ?"
+              ],
+              "es": "¿Vas al bosque?"
+            },
+            {
+              "et": "Ma jalutan sõpradega.",
+              "en": "I walk with friends.",
+              "alt_en": [
+                "I go for a walk with friends.",
+                "I walk with my friends."
+              ],
+              "fr": "Je me promène avec des amis.",
+              "alt_fr": [
+                "Je me promène avec mes amis."
+              ],
+              "es": "Paseo con amigos.",
+              "alt_es": [
+                "Paseo con mis amigos.",
+                "Camino con amigos."
+              ]
+            },
+            {
+              "et": "Rand on ilus.",
+              "en": "The beach is beautiful.",
+              "fr": "La plage est belle.",
+              "es": "La playa es bonita.",
+              "alt_es": [
+                "La playa es hermosa."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u13",
+      "title": "Ilm ja aastaajad",
+      "level": "A1",
+      "subtitle": {
+        "en": "Weather and seasons",
+        "fr": "Le temps et les saisons",
+        "es": "El clima y las estaciones"
+      },
+      "tip": {
+        "en": "\"Sajab vihma\" is literally \"it falls rain\", with rain in the partitive. Seasons take -l for \"in\": suvel (in summer), talvel (in winter).",
+        "fr": "« Sajab vihma » signifie littéralement « il tombe de la pluie », pluie au partitif. Les saisons prennent -l pour « en » : suvel (en été), talvel (en hiver).",
+        "es": "«Sajab vihma» es literalmente «cae lluvia», con lluvia en partitivo. Las estaciones llevan -l para «en»: suvel (en verano), talvel (en invierno)."
+      },
+      "lessons": [
+        {
+          "id": "u13l1",
+          "title": "Ilm",
+          "words": [
+            {
+              "et": "ilm",
+              "en": "weather",
+              "fr": "temps (météo)",
+              "alt_fr": [
+                "météo"
+              ],
+              "es": "tiempo (clima)",
+              "alt_es": [
+                "clima"
+              ]
+            },
+            {
+              "et": "soe",
+              "en": "warm",
+              "fr": "chaud",
+              "alt_fr": [
+                "chaude"
+              ],
+              "es": "cálido",
+              "alt_es": [
+                "caliente",
+                "templado"
+              ]
+            },
+            {
+              "et": "külm",
+              "en": "cold",
+              "fr": "froid",
+              "alt_fr": [
+                "froide"
+              ],
+              "es": "frío",
+              "alt_es": [
+                "fría"
+              ]
+            },
+            {
+              "et": "päike",
+              "en": "sun",
+              "fr": "soleil",
+              "es": "sol"
+            },
+            {
+              "et": "vihm",
+              "en": "rain",
+              "fr": "pluie",
+              "es": "lluvia"
+            },
+            {
+              "et": "vihma",
+              "en": "rain (object)",
+              "alt_en": [
+                "rain"
+              ],
+              "fr": "de la pluie",
+              "alt_fr": [
+                "pluie"
+              ],
+              "es": "lluvia (objeto)",
+              "alt_es": [
+                "lluvia"
+              ]
+            },
+            {
+              "et": "lumi",
+              "en": "snow",
+              "fr": "neige",
+              "es": "nieve"
+            },
+            {
+              "et": "tuul",
+              "en": "wind",
+              "fr": "vent",
+              "es": "viento"
+            },
+            {
+              "et": "sajab",
+              "en": "it rains",
+              "alt_en": [
+                "it falls",
+                "it is raining"
+              ],
+              "fr": "il pleut",
+              "alt_fr": [
+                "il tombe"
+              ],
+              "es": "llueve",
+              "alt_es": [
+                "cae"
+              ]
+            },
+            {
+              "et": "paistab",
+              "en": "shines",
+              "alt_en": [
+                "is shining"
+              ],
+              "fr": "brille",
+              "es": "brilla"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Täna on hea ilm.",
+              "en": "Today the weather is good.",
+              "alt_en": [
+                "The weather is good today.",
+                "Today is good weather."
+              ],
+              "fr": "Aujourd'hui, il fait beau.",
+              "alt_fr": [
+                "Aujourd'hui il fait beau.",
+                "Il fait beau aujourd'hui."
+              ],
+              "es": "Hoy hace buen tiempo.",
+              "alt_es": [
+                "Hoy el tiempo es bueno."
+              ]
+            },
+            {
+              "et": "Täna on külm.",
+              "en": "Today it is cold.",
+              "alt_en": [
+                "It is cold today.",
+                "Today is cold."
+              ],
+              "fr": "Aujourd'hui, il fait froid.",
+              "alt_fr": [
+                "Aujourd'hui il fait froid.",
+                "Il fait froid aujourd'hui."
+              ],
+              "es": "Hoy hace frío."
+            },
+            {
+              "et": "Päike paistab.",
+              "en": "The sun is shining.",
+              "alt_en": [
+                "The sun shines."
+              ],
+              "fr": "Le soleil brille.",
+              "es": "El sol brilla.",
+              "alt_es": [
+                "Brilla el sol."
+              ]
+            },
+            {
+              "et": "Sajab vihma.",
+              "en": "It is raining.",
+              "alt_en": [
+                "It rains.",
+                "It's raining."
+              ],
+              "fr": "Il pleut.",
+              "es": "Llueve.",
+              "alt_es": [
+                "Está lloviendo."
+              ]
+            },
+            {
+              "et": "Tuul on külm.",
+              "en": "The wind is cold.",
+              "fr": "Le vent est froid.",
+              "es": "El viento es frío.",
+              "alt_es": [
+                "El viento está frío."
+              ]
+            },
+            {
+              "et": "Lumi on valge.",
+              "en": "Snow is white.",
+              "alt_en": [
+                "The snow is white."
+              ],
+              "fr": "La neige est blanche.",
+              "es": "La nieve es blanca."
+            }
+          ]
+        },
+        {
+          "id": "u13l2",
+          "title": "Aastaajad",
+          "words": [
+            {
+              "et": "kevad",
+              "en": "spring",
+              "fr": "printemps",
+              "es": "primavera"
+            },
+            {
+              "et": "suvi",
+              "en": "summer",
+              "fr": "été",
+              "es": "verano"
+            },
+            {
+              "et": "sügis",
+              "en": "autumn",
+              "alt_en": [
+                "fall"
+              ],
+              "fr": "automne",
+              "es": "otoño"
+            },
+            {
+              "et": "talv",
+              "en": "winter",
+              "fr": "hiver",
+              "es": "invierno"
+            },
+            {
+              "et": "kevadel",
+              "en": "in spring",
+              "alt_en": [
+                "in the spring"
+              ],
+              "fr": "au printemps",
+              "es": "en primavera"
+            },
+            {
+              "et": "suvel",
+              "en": "in summer",
+              "alt_en": [
+                "in the summer"
+              ],
+              "fr": "en été",
+              "es": "en verano"
+            },
+            {
+              "et": "sügisel",
+              "en": "in autumn",
+              "alt_en": [
+                "in the autumn",
+                "in fall"
+              ],
+              "fr": "en automne",
+              "es": "en otoño"
+            },
+            {
+              "et": "talvel",
+              "en": "in winter",
+              "alt_en": [
+                "in the winter"
+              ],
+              "fr": "en hiver",
+              "es": "en invierno"
+            },
+            {
+              "et": "kuu",
+              "en": "month",
+              "alt_en": [
+                "moon"
+              ],
+              "fr": "mois",
+              "alt_fr": [
+                "lune"
+              ],
+              "es": "mes",
+              "alt_es": [
+                "luna"
+              ]
+            },
+            {
+              "et": "aasta",
+              "en": "year",
+              "fr": "année",
+              "alt_fr": [
+                "an"
+              ],
+              "es": "año"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Suvel on soe.",
+              "en": "In summer it is warm.",
+              "alt_en": [
+                "It is warm in summer.",
+                "In the summer it's warm."
+              ],
+              "fr": "En été, il fait chaud.",
+              "alt_fr": [
+                "En été il fait chaud.",
+                "Il fait chaud en été."
+              ],
+              "es": "En verano hace calor.",
+              "alt_es": [
+                "En verano es cálido."
+              ]
+            },
+            {
+              "et": "Talvel on külm.",
+              "en": "In winter it is cold.",
+              "alt_en": [
+                "It is cold in winter.",
+                "In the winter it's cold."
+              ],
+              "fr": "En hiver, il fait froid.",
+              "alt_fr": [
+                "En hiver il fait froid.",
+                "Il fait froid en hiver."
+              ],
+              "es": "En invierno hace frío."
+            },
+            {
+              "et": "Kevad on ilus.",
+              "en": "Spring is beautiful.",
+              "fr": "Le printemps est beau.",
+              "es": "La primavera es bonita.",
+              "alt_es": [
+                "La primavera es hermosa."
+              ]
+            },
+            {
+              "et": "Sügisel sajab vihma.",
+              "en": "In autumn it rains.",
+              "alt_en": [
+                "It rains in autumn.",
+                "In fall it rains."
+              ],
+              "fr": "En automne, il pleut.",
+              "alt_fr": [
+                "En automne il pleut.",
+                "Il pleut en automne."
+              ],
+              "es": "En otoño llueve."
+            },
+            {
+              "et": "Aasta on pikk.",
+              "en": "The year is long.",
+              "alt_en": [
+                "A year is long."
+              ],
+              "fr": "L'année est longue.",
+              "es": "El año es largo."
+            },
+            {
+              "et": "Kevadel paistab päike.",
+              "en": "In spring the sun shines.",
+              "alt_en": [
+                "The sun shines in spring.",
+                "In the spring the sun is shining."
+              ],
+              "fr": "Au printemps, le soleil brille.",
+              "alt_fr": [
+                "Au printemps le soleil brille.",
+                "Le soleil brille au printemps."
+              ],
+              "es": "En primavera brilla el sol.",
+              "alt_es": [
+                "En primavera el sol brilla."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u13l3",
+          "title": "Kuud",
+          "words": [
+            {
+              "et": "jaanuar",
+              "en": "January",
+              "fr": "janvier",
+              "es": "enero"
+            },
+            {
+              "et": "veebruar",
+              "en": "February",
+              "fr": "février",
+              "es": "febrero"
+            },
+            {
+              "et": "märts",
+              "en": "March",
+              "fr": "mars",
+              "es": "marzo"
+            },
+            {
+              "et": "aprill",
+              "en": "April",
+              "fr": "avril",
+              "es": "abril"
+            },
+            {
+              "et": "mai",
+              "en": "May",
+              "fr": "mai",
+              "es": "mayo"
+            },
+            {
+              "et": "juuni",
+              "en": "June",
+              "fr": "juin",
+              "es": "junio"
+            },
+            {
+              "et": "juuli",
+              "en": "July",
+              "fr": "juillet",
+              "es": "julio"
+            },
+            {
+              "et": "august",
+              "en": "August",
+              "fr": "août",
+              "es": "agosto"
+            },
+            {
+              "et": "september",
+              "en": "September",
+              "fr": "septembre",
+              "es": "septiembre"
+            },
+            {
+              "et": "oktoober",
+              "en": "October",
+              "fr": "octobre",
+              "es": "octubre"
+            },
+            {
+              "et": "november",
+              "en": "November",
+              "fr": "novembre",
+              "es": "noviembre"
+            },
+            {
+              "et": "detsember",
+              "en": "December",
+              "fr": "décembre",
+              "es": "diciembre"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Jaanuar on külm kuu.",
+              "en": "January is a cold month.",
+              "fr": "Janvier est un mois froid.",
+              "es": "Enero es un mes frío."
+            },
+            {
+              "et": "Juuli on soe kuu.",
+              "en": "July is a warm month.",
+              "fr": "Juillet est un mois chaud.",
+              "es": "Julio es un mes cálido.",
+              "alt_es": [
+                "Julio es un mes caluroso."
+              ]
+            },
+            {
+              "et": "Märts, aprill ja mai on kevad.",
+              "en": "March, April and May are spring.",
+              "fr": "Mars, avril et mai, c'est le printemps.",
+              "alt_fr": [
+                "Mars, avril et mai sont le printemps."
+              ],
+              "es": "Marzo, abril y mayo son primavera.",
+              "alt_es": [
+                "Marzo, abril y mayo son la primavera."
+              ]
+            },
+            {
+              "et": "Juuni, juuli ja august on suvi.",
+              "en": "June, July and August are summer.",
+              "fr": "Juin, juillet et août, c'est l'été.",
+              "alt_fr": [
+                "Juin, juillet et août sont l'été."
+              ],
+              "es": "Junio, julio y agosto son verano.",
+              "alt_es": [
+                "Junio, julio y agosto son el verano."
+              ]
+            },
+            {
+              "et": "Detsember on talv.",
+              "en": "December is winter.",
+              "fr": "Décembre, c'est l'hiver.",
+              "alt_fr": [
+                "Décembre est l'hiver."
+              ],
+              "es": "Diciembre es invierno."
+            },
+            {
+              "et": "Oktoober ja november on sügis.",
+              "en": "October and November are autumn.",
+              "alt_en": [
+                "October and November are fall."
+              ],
+              "fr": "Octobre et novembre, c'est l'automne.",
+              "alt_fr": [
+                "Octobre et novembre sont l'automne."
+              ],
+              "es": "Octubre y noviembre son otoño.",
+              "alt_es": [
+                "Octubre y noviembre son el otoño."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u14",
+      "title": "Tervis",
+      "level": "A1",
+      "subtitle": {
+        "en": "Health",
+        "fr": "La santé",
+        "es": "La salud"
+      },
+      "tip": {
+        "en": "\"Mul on pea valus\" = my head hurts (literally \"on me is head painful\"). \"Ma vajan abi\" = I need help. In an emergency call 112 and say \"Appi!\".",
+        "fr": "« Mul on pea valus » = j'ai mal à la tête (littéralement « sur moi est tête douloureuse »). « Ma vajan abi » = j'ai besoin d'aide. En cas d'urgence, appelez le 112 et dites « Appi ! ».",
+        "es": "«Mul on pea valus» = me duele la cabeza (literalmente «en mí está cabeza dolorida»). «Ma vajan abi» = necesito ayuda. En una emergencia llama al 112 y di «Appi!»."
+      },
+      "lessons": [
+        {
+          "id": "u14l1",
+          "title": "Keha",
+          "words": [
+            {
+              "et": "keha",
+              "en": "body",
+              "fr": "corps",
+              "es": "cuerpo"
+            },
+            {
+              "et": "pea",
+              "en": "head",
+              "fr": "tête",
+              "es": "cabeza"
+            },
+            {
+              "et": "käsi",
+              "en": "hand",
+              "alt_en": [
+                "arm"
+              ],
+              "fr": "main",
+              "alt_fr": [
+                "bras"
+              ],
+              "es": "mano",
+              "alt_es": [
+                "brazo"
+              ]
+            },
+            {
+              "et": "jalg",
+              "en": "leg",
+              "alt_en": [
+                "foot"
+              ],
+              "fr": "jambe",
+              "alt_fr": [
+                "pied"
+              ],
+              "es": "pierna",
+              "alt_es": [
+                "pie"
+              ]
+            },
+            {
+              "et": "silm",
+              "en": "eye",
+              "fr": "œil",
+              "es": "ojo"
+            },
+            {
+              "et": "silmad",
+              "en": "eyes",
+              "fr": "yeux",
+              "es": "ojos"
+            },
+            {
+              "et": "suu",
+              "en": "mouth",
+              "fr": "bouche",
+              "es": "boca"
+            },
+            {
+              "et": "nina",
+              "en": "nose",
+              "fr": "nez",
+              "es": "nariz"
+            },
+            {
+              "et": "juuksed",
+              "en": "hair",
+              "fr": "cheveux",
+              "es": "pelo",
+              "alt_es": [
+                "cabello"
+              ]
+            },
+            {
+              "et": "ilusad",
+              "en": "beautiful (plural)",
+              "alt_en": [
+                "beautiful",
+                "pretty"
+              ],
+              "fr": "beaux",
+              "alt_fr": [
+                "belles",
+                "jolis"
+              ],
+              "es": "bonitos",
+              "alt_es": [
+                "bonitas",
+                "hermosos",
+                "hermosas"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "See on minu käsi.",
+              "en": "This is my hand.",
+              "alt_en": [
+                "This is my arm."
+              ],
+              "fr": "C'est ma main.",
+              "alt_fr": [
+                "C'est mon bras."
+              ],
+              "es": "Esta es mi mano.",
+              "alt_es": [
+                "Este es mi brazo."
+              ]
+            },
+            {
+              "et": "Minu juuksed on mustad.",
+              "en": "My hair is black.",
+              "fr": "Mes cheveux sont noirs.",
+              "es": "Mi pelo es negro.",
+              "alt_es": [
+                "Mi cabello es negro."
+              ]
+            },
+            {
+              "et": "Silmad on ilusad.",
+              "en": "The eyes are beautiful.",
+              "alt_en": [
+                "The eyes are pretty."
+              ],
+              "fr": "Les yeux sont beaux.",
+              "es": "Los ojos son bonitos.",
+              "alt_es": [
+                "Los ojos son hermosos."
+              ]
+            },
+            {
+              "et": "Jalg on pikk.",
+              "en": "The leg is long.",
+              "fr": "La jambe est longue.",
+              "es": "La pierna es larga."
+            },
+            {
+              "et": "Nina ja suu.",
+              "en": "Nose and mouth.",
+              "fr": "Le nez et la bouche.",
+              "alt_fr": [
+                "Nez et bouche."
+              ],
+              "es": "Nariz y boca.",
+              "alt_es": [
+                "La nariz y la boca."
+              ]
+            },
+            {
+              "et": "Pea on suur.",
+              "en": "The head is big.",
+              "fr": "La tête est grande.",
+              "alt_fr": [
+                "La tête est grosse."
+              ],
+              "es": "La cabeza es grande."
+            }
+          ]
+        },
+        {
+          "id": "u14l2",
+          "title": "Mul on valus",
+          "words": [
+            {
+              "et": "valus",
+              "en": "painful",
+              "alt_en": [
+                "sore",
+                "hurts"
+              ],
+              "fr": "douloureux",
+              "alt_fr": [
+                "douloureuse",
+                "mal"
+              ],
+              "es": "dolorido",
+              "alt_es": [
+                "dolorida",
+                "duele"
+              ]
+            },
+            {
+              "et": "mul on valus",
+              "en": "I am in pain",
+              "alt_en": [
+                "it hurts",
+                "I hurt"
+              ],
+              "fr": "j'ai mal",
+              "es": "me duele",
+              "alt_es": [
+                "tengo dolor"
+              ]
+            },
+            {
+              "et": "pea valutab",
+              "en": "my head aches",
+              "alt_en": [
+                "head aches",
+                "headache"
+              ],
+              "fr": "la tête fait mal",
+              "alt_fr": [
+                "mal de tête"
+              ],
+              "es": "la cabeza duele",
+              "alt_es": [
+                "dolor de cabeza"
+              ]
+            },
+            {
+              "et": "haige",
+              "en": "sick",
+              "alt_en": [
+                "ill"
+              ],
+              "fr": "malade",
+              "es": "enfermo",
+              "alt_es": [
+                "enferma"
+              ]
+            },
+            {
+              "et": "terve",
+              "en": "healthy",
+              "alt_en": [
+                "well"
+              ],
+              "fr": "en bonne santé",
+              "alt_fr": [
+                "sain",
+                "saine"
+              ],
+              "es": "sano",
+              "alt_es": [
+                "sana",
+                "saludable"
+              ]
+            },
+            {
+              "et": "palavik",
+              "en": "fever",
+              "fr": "fièvre",
+              "es": "fiebre"
+            },
+            {
+              "et": "rohi",
+              "en": "medicine",
+              "alt_en": [
+                "drug"
+              ],
+              "fr": "médicament",
+              "es": "medicina",
+              "alt_es": [
+                "medicamento"
+              ]
+            },
+            {
+              "et": "rohtu",
+              "en": "medicine (object)",
+              "alt_en": [
+                "medicine"
+              ],
+              "fr": "du médicament",
+              "alt_fr": [
+                "un médicament"
+              ],
+              "es": "medicina (objeto)",
+              "alt_es": [
+                "medicina",
+                "medicamento"
+              ]
+            },
+            {
+              "et": "võtan",
+              "en": "take (I)",
+              "alt_en": [
+                "I take",
+                "take"
+              ],
+              "fr": "prends (je)",
+              "alt_fr": [
+                "je prends",
+                "prends"
+              ],
+              "es": "tomo"
+            },
+            {
+              "et": "väsinud",
+              "en": "tired",
+              "fr": "fatigué",
+              "alt_fr": [
+                "fatiguée"
+              ],
+              "es": "cansado",
+              "alt_es": [
+                "cansada"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Mul on pea valus.",
+              "en": "My head hurts.",
+              "alt_en": [
+                "I have a headache.",
+                "My head is sore."
+              ],
+              "fr": "J'ai mal à la tête.",
+              "es": "Me duele la cabeza.",
+              "alt_es": [
+                "Tengo dolor de cabeza."
+              ]
+            },
+            {
+              "et": "Ma olen haige.",
+              "en": "I am sick.",
+              "alt_en": [
+                "I am ill.",
+                "I'm sick."
+              ],
+              "fr": "Je suis malade.",
+              "es": "Estoy enfermo.",
+              "alt_es": [
+                "Estoy enferma."
+              ]
+            },
+            {
+              "et": "Mul on palavik.",
+              "en": "I have a fever.",
+              "fr": "J'ai de la fièvre.",
+              "es": "Tengo fiebre."
+            },
+            {
+              "et": "Ma võtan rohtu.",
+              "en": "I take medicine.",
+              "alt_en": [
+                "I am taking medicine.",
+                "I take a medicine."
+              ],
+              "fr": "Je prends un médicament.",
+              "alt_fr": [
+                "Je prends des médicaments."
+              ],
+              "es": "Tomo medicina.",
+              "alt_es": [
+                "Tomo un medicamento.",
+                "Tomo medicamentos."
+              ]
+            },
+            {
+              "et": "Ma olen väga väsinud.",
+              "en": "I am very tired.",
+              "alt_en": [
+                "I'm very tired."
+              ],
+              "fr": "Je suis très fatigué.",
+              "alt_fr": [
+                "Je suis très fatiguée."
+              ],
+              "es": "Estoy muy cansado.",
+              "alt_es": [
+                "Estoy muy cansada."
+              ]
+            },
+            {
+              "et": "Kas sa oled terve?",
+              "en": "Are you healthy?",
+              "alt_en": [
+                "Are you well?"
+              ],
+              "fr": "Es-tu en bonne santé ?",
+              "alt_fr": [
+                "Tu es en bonne santé ?",
+                "Tu vas bien ?"
+              ],
+              "es": "¿Estás sano?",
+              "alt_es": [
+                "¿Estás sana?",
+                "¿Estás bien?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u14l3",
+          "title": "Arsti juures",
+          "words": [
+            {
+              "et": "arsti juures",
+              "en": "at the doctor's",
+              "alt_en": [
+                "at the doctor"
+              ],
+              "fr": "chez le médecin",
+              "es": "en el médico",
+              "alt_es": [
+                "en la consulta del médico"
+              ]
+            },
+            {
+              "et": "appi",
+              "en": "help!",
+              "alt_en": [
+                "help"
+              ],
+              "fr": "au secours !",
+              "alt_fr": [
+                "à l'aide !"
+              ],
+              "es": "¡socorro!",
+              "alt_es": [
+                "¡ayuda!"
+              ]
+            },
+            {
+              "et": "kiirabi",
+              "en": "ambulance",
+              "fr": "ambulance",
+              "es": "ambulancia"
+            },
+            {
+              "et": "haiglas",
+              "en": "in the hospital",
+              "alt_en": [
+                "at the hospital"
+              ],
+              "fr": "à l'hôpital",
+              "es": "en el hospital"
+            },
+            {
+              "et": "apteegis",
+              "en": "at the pharmacy",
+              "alt_en": [
+                "in the pharmacy"
+              ],
+              "fr": "à la pharmacie",
+              "es": "en la farmacia"
+            },
+            {
+              "et": "mis juhtus?",
+              "en": "what happened?",
+              "fr": "que s'est-il passé ?",
+              "alt_fr": [
+                "qu'est-ce qui s'est passé ?"
+              ],
+              "es": "¿qué pasó?",
+              "alt_es": [
+                "¿qué ha pasado?"
+              ]
+            },
+            {
+              "et": "ma vajan",
+              "en": "I need",
+              "fr": "j'ai besoin de",
+              "alt_fr": [
+                "j'ai besoin"
+              ],
+              "es": "necesito"
+            },
+            {
+              "et": "abi",
+              "en": "help",
+              "alt_en": [
+                "assistance"
+              ],
+              "fr": "aide",
+              "es": "ayuda"
+            },
+            {
+              "et": "parem",
+              "en": "better",
+              "fr": "mieux",
+              "alt_fr": [
+                "meilleur"
+              ],
+              "es": "mejor"
+            },
+            {
+              "et": "nüüd",
+              "en": "now",
+              "fr": "maintenant",
+              "es": "ahora"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Appi! Ma vajan abi.",
+              "en": "Help! I need help.",
+              "fr": "Au secours ! J'ai besoin d'aide.",
+              "alt_fr": [
+                "À l'aide ! J'ai besoin d'aide."
+              ],
+              "es": "¡Socorro! Necesito ayuda.",
+              "alt_es": [
+                "¡Ayuda! Necesito ayuda."
+              ]
+            },
+            {
+              "et": "Mis juhtus?",
+              "en": "What happened?",
+              "fr": "Que s'est-il passé ?",
+              "alt_fr": [
+                "Qu'est-ce qui s'est passé ?"
+              ],
+              "es": "¿Qué pasó?",
+              "alt_es": [
+                "¿Qué ha pasado?"
+              ]
+            },
+            {
+              "et": "Ta on haiglas.",
+              "en": "He is in the hospital.",
+              "alt_en": [
+                "She is in the hospital.",
+                "He is at the hospital.",
+                "She is at the hospital."
+              ],
+              "fr": "Il est à l'hôpital.",
+              "alt_fr": [
+                "Elle est à l'hôpital."
+              ],
+              "es": "Está en el hospital.",
+              "alt_es": [
+                "Él está en el hospital.",
+                "Ella está en el hospital."
+              ]
+            },
+            {
+              "et": "Rohi on apteegis.",
+              "en": "The medicine is at the pharmacy.",
+              "alt_en": [
+                "The medicine is in the pharmacy."
+              ],
+              "fr": "Le médicament est à la pharmacie.",
+              "es": "La medicina está en la farmacia.",
+              "alt_es": [
+                "El medicamento está en la farmacia."
+              ]
+            },
+            {
+              "et": "Ma olen arsti juures.",
+              "en": "I am at the doctor's.",
+              "alt_en": [
+                "I am at the doctor.",
+                "I'm at the doctor's."
+              ],
+              "fr": "Je suis chez le médecin.",
+              "es": "Estoy en el médico.",
+              "alt_es": [
+                "Estoy en la consulta del médico."
+              ]
+            },
+            {
+              "et": "Nüüd on parem.",
+              "en": "Now it is better.",
+              "alt_en": [
+                "It is better now.",
+                "Now it's better."
+              ],
+              "fr": "Maintenant, c'est mieux.",
+              "alt_fr": [
+                "Maintenant c'est mieux.",
+                "C'est mieux maintenant."
+              ],
+              "es": "Ahora está mejor.",
+              "alt_es": [
+                "Ahora es mejor."
+              ]
+            },
+            {
+              "et": "Kiirabi on siin.",
+              "en": "The ambulance is here.",
+              "fr": "L'ambulance est ici.",
+              "alt_fr": [
+                "L'ambulance est là."
+              ],
+              "es": "La ambulancia está aquí."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u15",
+      "title": "Eile ja homme",
+      "level": "A1",
+      "subtitle": {
+        "en": "Yesterday and tomorrow",
+        "fr": "Hier et demain",
+        "es": "Ayer y mañana"
+      },
+      "tip": {
+        "en": "The simple past adds -si-/-i-: ma olin (I was), ma käisin (I went), ma töötasin (I worked), ma sõin (I ate). Estonian has no future tense: the present with homme (tomorrow) or varsti (soon) does the job.",
+        "fr": "Le passé simple ajoute -si-/-i- : ma olin (j'étais), ma käisin (je suis allé), ma töötasin (j'ai travaillé), ma sõin (j'ai mangé). L'estonien n'a pas de futur : le présent avec homme (demain) ou varsti (bientôt) suffit.",
+        "es": "El pasado añade -si-/-i-: ma olin (yo era/estaba), ma käisin (fui), ma töötasin (trabajé), ma sõin (comí). El estonio no tiene futuro: el presente con homme (mañana) o varsti (pronto) basta."
+      },
+      "lessons": [
+        {
+          "id": "u15l1",
+          "title": "Eile",
+          "words": [
+            {
+              "et": "olin",
+              "en": "was (I)",
+              "alt_en": [
+                "I was"
+              ],
+              "fr": "étais (je)",
+              "alt_fr": [
+                "j'étais"
+              ],
+              "es": "era",
+              "alt_es": [
+                "estaba",
+                "fui",
+                "estuve"
+              ]
+            },
+            {
+              "et": "olid",
+              "en": "were (you, they)",
+              "alt_en": [
+                "you were",
+                "they were",
+                "were"
+              ],
+              "fr": "étais (tu)",
+              "alt_fr": [
+                "tu étais",
+                "ils étaient",
+                "étaient"
+              ],
+              "es": "eras",
+              "alt_es": [
+                "estabas",
+                "eran",
+                "estaban"
+              ]
+            },
+            {
+              "et": "olime",
+              "en": "were (we)",
+              "alt_en": [
+                "we were",
+                "were"
+              ],
+              "fr": "étions (nous)",
+              "alt_fr": [
+                "nous étions",
+                "étions"
+              ],
+              "es": "éramos",
+              "alt_es": [
+                "estábamos",
+                "estuvimos",
+                "fuimos"
+              ]
+            },
+            {
+              "et": "käisin",
+              "en": "went (I)",
+              "alt_en": [
+                "I went",
+                "went"
+              ],
+              "fr": "suis allé (je)",
+              "alt_fr": [
+                "je suis allé",
+                "je suis allée"
+              ],
+              "es": "fui"
+            },
+            {
+              "et": "käisid",
+              "en": "went (you)",
+              "alt_en": [
+                "you went",
+                "went"
+              ],
+              "fr": "es allé (tu)",
+              "alt_fr": [
+                "tu es allé",
+                "tu es allée"
+              ],
+              "es": "fuiste"
+            },
+            {
+              "et": "sõin",
+              "en": "ate (I)",
+              "alt_en": [
+                "I ate",
+                "ate"
+              ],
+              "fr": "ai mangé (je)",
+              "alt_fr": [
+                "j'ai mangé"
+              ],
+              "es": "comí"
+            },
+            {
+              "et": "jõin",
+              "en": "drank (I)",
+              "alt_en": [
+                "I drank",
+                "drank"
+              ],
+              "fr": "ai bu (je)",
+              "alt_fr": [
+                "j'ai bu"
+              ],
+              "es": "bebí"
+            },
+            {
+              "et": "poes",
+              "en": "in the shop",
+              "alt_en": [
+                "at the shop",
+                "in the store"
+              ],
+              "fr": "au magasin",
+              "alt_fr": [
+                "dans le magasin"
+              ],
+              "es": "en la tienda"
+            },
+            {
+              "et": "Tartus",
+              "en": "in Tartu",
+              "fr": "à Tartu",
+              "es": "en Tartu"
+            },
+            {
+              "et": "möödunud nädalal",
+              "en": "last week",
+              "fr": "la semaine dernière",
+              "es": "la semana pasada"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Eile ma olin kodus.",
+              "en": "Yesterday I was at home.",
+              "alt_en": [
+                "I was at home yesterday."
+              ],
+              "fr": "Hier, j'étais à la maison.",
+              "alt_fr": [
+                "Hier j'étais à la maison.",
+                "J'étais à la maison hier."
+              ],
+              "es": "Ayer estaba en casa.",
+              "alt_es": [
+                "Ayer estuve en casa.",
+                "Ayer yo estaba en casa."
+              ]
+            },
+            {
+              "et": "Kus sa eile olid?",
+              "en": "Where were you yesterday?",
+              "fr": "Où étais-tu hier ?",
+              "alt_fr": [
+                "Tu étais où hier ?"
+              ],
+              "es": "¿Dónde estabas ayer?",
+              "alt_es": [
+                "¿Dónde estuviste ayer?"
+              ]
+            },
+            {
+              "et": "Ma käisin poes.",
+              "en": "I went to the shop.",
+              "alt_en": [
+                "I went to the store.",
+                "I was at the shop."
+              ],
+              "fr": "Je suis allé au magasin.",
+              "alt_fr": [
+                "Je suis allée au magasin."
+              ],
+              "es": "Fui a la tienda."
+            },
+            {
+              "et": "Eile õhtul ma sõin kala.",
+              "en": "Yesterday evening I ate fish.",
+              "alt_en": [
+                "Last night I ate fish.",
+                "I ate fish yesterday evening."
+              ],
+              "fr": "Hier soir, j'ai mangé du poisson.",
+              "alt_fr": [
+                "Hier soir j'ai mangé du poisson."
+              ],
+              "es": "Ayer por la noche comí pescado.",
+              "alt_es": [
+                "Anoche comí pescado."
+              ]
+            },
+            {
+              "et": "Me olime kinos.",
+              "en": "We were at the cinema.",
+              "alt_en": [
+                "We were at the movies."
+              ],
+              "fr": "Nous étions au cinéma.",
+              "es": "Estábamos en el cine.",
+              "alt_es": [
+                "Estuvimos en el cine.",
+                "Fuimos al cine."
+              ]
+            },
+            {
+              "et": "Möödunud nädalal ma käisin Tartus.",
+              "en": "Last week I went to Tartu.",
+              "alt_en": [
+                "Last week I was in Tartu.",
+                "I went to Tartu last week."
+              ],
+              "fr": "La semaine dernière, je suis allé à Tartu.",
+              "alt_fr": [
+                "La semaine dernière je suis allé à Tartu.",
+                "La semaine dernière je suis allée à Tartu."
+              ],
+              "es": "La semana pasada fui a Tartu.",
+              "alt_es": [
+                "La semana pasada estuve en Tartu."
+              ]
+            },
+            {
+              "et": "Hommikul ma jõin kohvi.",
+              "en": "In the morning I drank coffee.",
+              "alt_en": [
+                "I drank coffee in the morning."
+              ],
+              "fr": "Le matin, j'ai bu du café.",
+              "alt_fr": [
+                "Le matin j'ai bu du café."
+              ],
+              "es": "Por la mañana bebí café."
+            }
+          ]
+        },
+        {
+          "id": "u15l2",
+          "title": "Mida sa tegid?",
+          "words": [
+            {
+              "et": "mida",
+              "en": "what (object)",
+              "alt_en": [
+                "what"
+              ],
+              "fr": "que",
+              "alt_fr": [
+                "quoi",
+                "qu'est-ce que"
+              ],
+              "es": "qué"
+            },
+            {
+              "et": "tegid",
+              "en": "did (you)",
+              "alt_en": [
+                "you did",
+                "did"
+              ],
+              "fr": "as fait (tu)",
+              "alt_fr": [
+                "tu as fait",
+                "as fait"
+              ],
+              "es": "hiciste"
+            },
+            {
+              "et": "tegin",
+              "en": "did (I)",
+              "alt_en": [
+                "I did",
+                "did"
+              ],
+              "fr": "ai fait (je)",
+              "alt_fr": [
+                "j'ai fait",
+                "ai fait"
+              ],
+              "es": "hice"
+            },
+            {
+              "et": "töötasin",
+              "en": "worked (I)",
+              "alt_en": [
+                "I worked",
+                "worked"
+              ],
+              "fr": "ai travaillé (je)",
+              "alt_fr": [
+                "j'ai travaillé"
+              ],
+              "es": "trabajé"
+            },
+            {
+              "et": "õppisin",
+              "en": "studied (I)",
+              "alt_en": [
+                "I studied",
+                "I learned",
+                "studied"
+              ],
+              "fr": "ai étudié (je)",
+              "alt_fr": [
+                "j'ai étudié",
+                "j'ai appris"
+              ],
+              "es": "estudié",
+              "alt_es": [
+                "aprendí"
+              ]
+            },
+            {
+              "et": "lugesin",
+              "en": "read (I, past)",
+              "alt_en": [
+                "I read",
+                "read"
+              ],
+              "fr": "ai lu (je)",
+              "alt_fr": [
+                "j'ai lu"
+              ],
+              "es": "leí"
+            },
+            {
+              "et": "vaatasin",
+              "en": "watched (I)",
+              "alt_en": [
+                "I watched",
+                "watched"
+              ],
+              "fr": "ai regardé (je)",
+              "alt_fr": [
+                "j'ai regardé"
+              ],
+              "es": "vi",
+              "alt_es": [
+                "miré"
+              ]
+            },
+            {
+              "et": "magasin",
+              "en": "slept (I)",
+              "alt_en": [
+                "I slept",
+                "slept"
+              ],
+              "fr": "ai dormi (je)",
+              "alt_fr": [
+                "j'ai dormi"
+              ],
+              "es": "dormí"
+            },
+            {
+              "et": "kaua",
+              "en": "long (time)",
+              "alt_en": [
+                "for a long time",
+                "long"
+              ],
+              "fr": "longtemps",
+              "es": "mucho tiempo",
+              "alt_es": [
+                "largo rato"
+              ]
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Mida sa eile tegid?",
+              "en": "What did you do yesterday?",
+              "fr": "Qu'as-tu fait hier ?",
+              "alt_fr": [
+                "Qu'est-ce que tu as fait hier ?",
+                "Tu as fait quoi hier ?"
+              ],
+              "es": "¿Qué hiciste ayer?"
+            },
+            {
+              "et": "Ma töötasin.",
+              "en": "I worked.",
+              "fr": "J'ai travaillé.",
+              "es": "Trabajé.",
+              "alt_es": [
+                "Yo trabajé."
+              ]
+            },
+            {
+              "et": "Ma õppisin eesti keelt.",
+              "en": "I studied Estonian.",
+              "alt_en": [
+                "I learned Estonian."
+              ],
+              "fr": "J'ai étudié l'estonien.",
+              "alt_fr": [
+                "J'ai appris l'estonien."
+              ],
+              "es": "Estudié estonio.",
+              "alt_es": [
+                "Aprendí estonio."
+              ]
+            },
+            {
+              "et": "Ma lugesin raamatut.",
+              "en": "I read a book.",
+              "alt_en": [
+                "I was reading a book."
+              ],
+              "fr": "J'ai lu un livre.",
+              "es": "Leí un libro."
+            },
+            {
+              "et": "Ma vaatasin telerit.",
+              "en": "I watched TV.",
+              "alt_en": [
+                "I watched television."
+              ],
+              "fr": "J'ai regardé la télé.",
+              "alt_fr": [
+                "J'ai regardé la télévision."
+              ],
+              "es": "Vi la tele.",
+              "alt_es": [
+                "Vi la televisión.",
+                "Miré la tele."
+              ]
+            },
+            {
+              "et": "Ma magasin kaua.",
+              "en": "I slept for a long time.",
+              "alt_en": [
+                "I slept long.",
+                "I slept a long time."
+              ],
+              "fr": "J'ai dormi longtemps.",
+              "es": "Dormí mucho tiempo.",
+              "alt_es": [
+                "Dormí mucho."
+              ]
+            },
+            {
+              "et": "Mida sa tegid? Ma tegin süüa.",
+              "en": "What did you do? I cooked.",
+              "alt_en": [
+                "What did you do? I made food."
+              ],
+              "fr": "Qu'as-tu fait ? J'ai fait à manger.",
+              "alt_fr": [
+                "Qu'est-ce que tu as fait ? J'ai cuisiné."
+              ],
+              "es": "¿Qué hiciste? Cociné.",
+              "alt_es": [
+                "¿Qué hiciste? Preparé la comida."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u15l3",
+          "title": "Homme ja varsti",
+          "words": [
+            {
+              "et": "järgmisel nädalal",
+              "en": "next week",
+              "fr": "la semaine prochaine",
+              "es": "la semana que viene",
+              "alt_es": [
+                "la próxima semana"
+              ]
+            },
+            {
+              "et": "plaan",
+              "en": "plan",
+              "fr": "plan",
+              "alt_fr": [
+                "projet"
+              ],
+              "es": "plan"
+            },
+            {
+              "et": "minna",
+              "en": "to go",
+              "fr": "aller",
+              "es": "ir"
+            },
+            {
+              "et": "tahan minna",
+              "en": "I want to go",
+              "fr": "je veux aller",
+              "es": "quiero ir"
+            },
+            {
+              "et": "varsti",
+              "en": "soon",
+              "fr": "bientôt",
+              "es": "pronto"
+            },
+            {
+              "et": "puhkus",
+              "en": "holiday",
+              "alt_en": [
+                "vacation"
+              ],
+              "fr": "vacances",
+              "alt_fr": [
+                "congé"
+              ],
+              "es": "vacaciones"
+            },
+            {
+              "et": "reisin",
+              "en": "travel (I)",
+              "alt_en": [
+                "I travel",
+                "travel"
+              ],
+              "fr": "voyage (je)",
+              "alt_fr": [
+                "je voyage",
+                "voyage"
+              ],
+              "es": "viajo"
+            },
+            {
+              "et": "Pariisi",
+              "en": "to Paris",
+              "fr": "à Paris",
+              "es": "a París"
+            },
+            {
+              "et": "Eestisse",
+              "en": "to Estonia",
+              "fr": "en Estonie",
+              "es": "a Estonia"
+            }
+          ],
+          "sentences": [
+            {
+              "et": "Homme ma lähen tööle.",
+              "en": "Tomorrow I go to work.",
+              "alt_en": [
+                "Tomorrow I am going to work.",
+                "I go to work tomorrow."
+              ],
+              "fr": "Demain, je vais au travail.",
+              "alt_fr": [
+                "Demain je vais au travail."
+              ],
+              "es": "Mañana voy al trabajo."
+            },
+            {
+              "et": "Järgmisel nädalal ma reisin Pariisi.",
+              "en": "Next week I travel to Paris.",
+              "alt_en": [
+                "Next week I am travelling to Paris.",
+                "Next week I'm traveling to Paris."
+              ],
+              "fr": "La semaine prochaine, je voyage à Paris.",
+              "alt_fr": [
+                "La semaine prochaine je voyage à Paris.",
+                "La semaine prochaine je vais à Paris."
+              ],
+              "es": "La semana que viene viajo a París.",
+              "alt_es": [
+                "La próxima semana viajo a París."
+              ]
+            },
+            {
+              "et": "Ma tahan minna Eestisse.",
+              "en": "I want to go to Estonia.",
+              "fr": "Je veux aller en Estonie.",
+              "es": "Quiero ir a Estonia."
+            },
+            {
+              "et": "Varsti on puhkus.",
+              "en": "Soon it is holiday.",
+              "alt_en": [
+                "The holidays are soon.",
+                "Vacation is soon.",
+                "Soon it's the holidays."
+              ],
+              "fr": "Bientôt, ce sont les vacances.",
+              "alt_fr": [
+                "Bientôt ce sont les vacances.",
+                "Les vacances sont bientôt.",
+                "Bientôt les vacances."
+              ],
+              "es": "Pronto son las vacaciones.",
+              "alt_es": [
+                "Pronto hay vacaciones.",
+                "Las vacaciones son pronto."
+              ]
+            },
+            {
+              "et": "Suvel ma olen Eestis.",
+              "en": "In summer I am in Estonia.",
+              "alt_en": [
+                "I am in Estonia in the summer.",
+                "In the summer I'm in Estonia."
+              ],
+              "fr": "En été, je suis en Estonie.",
+              "alt_fr": [
+                "En été je suis en Estonie."
+              ],
+              "es": "En verano estoy en Estonia."
+            },
+            {
+              "et": "See on hea plaan.",
+              "en": "This is a good plan.",
+              "alt_en": [
+                "That is a good plan.",
+                "It is a good plan."
+              ],
+              "fr": "C'est un bon plan.",
+              "alt_fr": [
+                "C'est un bon projet."
+              ],
+              "es": "Es un buen plan.",
+              "alt_es": [
+                "Este es un buen plan."
+              ]
+            }
+          ]
+        }
       ]
     }
   ],
@@ -1778,5 +7774,26 @@
     "en",
     "fr",
     "es"
-  ]
+  ],
+  "levels": {
+    "A1": {
+      "units": [
+        "u1",
+        "u2",
+        "u3",
+        "u4",
+        "u5",
+        "u6",
+        "u7",
+        "u8",
+        "u9",
+        "u10",
+        "u11",
+        "u12",
+        "u13",
+        "u14",
+        "u15"
+      ]
+    }
+  }
 }

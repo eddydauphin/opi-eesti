@@ -64,6 +64,33 @@ void main() {
       }
     });
 
+    test('no distractor is a synonym of the answer', () {
+      for (final lang in ['en', 'fr', 'es']) {
+        final gen = ExerciseGenerator(course, lang: lang, random: Random(11));
+        for (final lesson in course.lessons) {
+          for (final ex in gen.forLesson(lesson)) {
+            if (ex is ChoiceExercise) {
+              final word = course.wordByEt(ex.wordKeys.first)!;
+              final accepted = word.accepted(lang).map(normalizeAnswer).toSet();
+              for (var i = 0; i < ex.options.length; i++) {
+                if (i == ex.correctIndex) continue;
+                final opt = ex.options[i];
+                final other = course.wordByEt(opt);
+                final meanings = other != null
+                    ? other.accepted(lang).map(normalizeAnswer)
+                    : [normalizeAnswer(opt)];
+                expect(meanings.any(accepted.contains), isFalse,
+                    reason: '$lang ${lesson.id}: "${ex.question}" offers "$opt" next to "${word.et}"');
+              }
+            } else if (ex is MatchPairsExercise) {
+              final meanings = ex.pairs.map((p) => normalizeAnswer(p.$2)).toList();
+              expect(meanings.toSet().length, meanings.length, reason: '$lang ${lesson.id}');
+            }
+          }
+        }
+      }
+    });
+
     test('listening can be left out', () {
       final gen = ExerciseGenerator(course, random: Random(4));
       final ex = gen.forLesson(course.lessons.first, includeListening: false);

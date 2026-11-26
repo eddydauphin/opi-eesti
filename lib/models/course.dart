@@ -79,10 +79,14 @@ class Unit {
     required this.subtitle,
     required this.lessons,
     required this.tip,
+    this.level = 'A1',
   });
 
   final String id;
   final String title;
+
+  /// CEFR level this unit belongs to, e.g. "A1".
+  final String level;
   final LocalizedText subtitle;
   final LocalizedText tip;
   final List<Lesson> lessons;
@@ -90,6 +94,7 @@ class Unit {
   factory Unit.fromJson(Map<String, dynamic> json) => Unit(
         id: json['id'] as String,
         title: json['title'] as String,
+        level: json['level'] as String? ?? 'A1',
         subtitle: LocalizedText.fromJson(json['subtitle']),
         tip: LocalizedText.fromJson(json['tip']),
         lessons: (json['lessons'] as List)
