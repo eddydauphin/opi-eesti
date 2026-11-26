@@ -14,7 +14,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HAS_RELEASE_KEY: ${{ secrets.SIGNING_KEY != '' && secrets.KEYSTORE_PASSWORD != '' }}
+      HAS_RELEASE_KEY: ${{ (secrets.SIGNING_KEY != '' || secrets.KEYSTORE_BASE64 != '') && secrets.KEYSTORE_PASSWORD != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -42,13 +42,19 @@ jobs:
       - name: Prepare release signing
         if: env.HAS_RELEASE_KEY == 'true'
         env:
-          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+          # The key may have been saved under either secret name.
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY || secrets.KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         run: |
           echo "$SIGNING_KEY" | tr -d ' \n\r' | base64 -d > key.der
-          openssl pkey -inform DER -in key.der -out key.pem
-          openssl pkcs12 -export -in android/signing-cert.pem -inkey key.pem \
-            -name opieesti -out android/app/upload-keystore.jks -passout env:KEYSTORE_PASSWORD
+          if openssl pkey -inform DER -in key.der -out key.pem 2>/dev/null; then
+            # A bare private key: pair it with the committed certificate.
+            openssl pkcs12 -export -in android/signing-cert.pem -inkey key.pem \
+              -name opieesti -out android/app/upload-keystore.jks -passout env:KEYSTORE_PASSWORD
+          else
+            # A whole keystore (older instructions): use it as is.
+            cp key.der android/app/upload-keystore.jks
+          fi
           rm -f key.der key.pem
           cat > android/key.properties <<EOF
           storeFile=upload-keystore.jks
